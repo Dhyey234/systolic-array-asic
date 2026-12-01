@@ -1,0 +1,1435 @@
+{
+  "schema_version": 2,
+  "design": "INT8 Systolic Array Accelerator",
+  "assumed_clock_mhz": 100.0,
+  "operations_per_mac": 2,
+  "measurement_notes": {
+    "observed_rtl_counters": "Verilator execution and hardware CSRs; a cycle has no wall-clock duration.",
+    "derived_from_counters": "Calculated from observed cycles and transfer counts; GOPS and MB/s use the assumed clock.",
+    "analytical": "Formula based on dimensions, fixed skew/retirement schedule, and bus width.",
+    "host_matrix_bus_data_bytes": "A/B/C only, excluding control, status, bias, and counter transactions.",
+    "physical_configurations": "Stage-specific Yosys and OpenROAD estimates. Vectorless power values with a convergence warning are diagnostic.",
+    "post_route_estimates": "Extracted timing and cell area. GOPS projections require setup and hold to meet the target and zero detailed-router violations. Peak GOPS assumes every MAC is active. Stream DRC is reported separately."
+  },
+  "measurements": [
+    {
+      "case": "bench_1x1x1",
+      "shape_mnk": [
+        1,
+        1,
+        1
+      ],
+      "array_size": 4,
+      "max_dim": 8,
+      "observed_rtl_counters": {
+        "cycles": 12,
+        "macs": 1,
+        "act_reads": 1,
+        "weight_reads": 1,
+        "output_writes": 1,
+        "tiles": 1,
+        "feed_cycles": 7,
+        "host_cycles": 34,
+        "start_to_last_result_cycles": 18,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 12,
+        "macs": 1,
+        "act_reads": 1,
+        "weight_reads": 1,
+        "output_writes": 1,
+        "tiles": 1,
+        "feed_cycles": 7
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 0.08333333333333333,
+        "macs_per_host_cycle": 0.029411764705882353,
+        "macs_per_feed_cycle": 0.14285714285714285,
+        "device_pe_utilization": 0.005208333333333333,
+        "feed_pe_utilization": 0.008928571428571428,
+        "local_a_b_read_bytes": 2,
+        "local_c_write_bytes": 4,
+        "local_read_bytes_per_feed_cycle": 0.2857142857142857,
+        "local_traffic_bytes_per_device_cycle": 0.5,
+        "projected_device_gops_at_assumed_clock": 0.016666666666666663,
+        "projected_host_gops_at_assumed_clock": 0.0058823529411764705,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 50.0
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 16,
+        "peak_gops_at_assumed_clock": 3.2,
+        "peak_local_a_b_read_bytes_per_cycle": 8,
+        "peak_local_c_write_bytes_per_cycle": 16,
+        "dense_host_matrix_payload_bytes": 6,
+        "host_matrix_bus_data_bytes": 12,
+        "activation_buffer_fraction": 0.015625,
+        "weight_buffer_fraction": 0.015625,
+        "accumulator_buffer_fraction": 0.015625,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 15,
+        "skew_and_drain_cycles": 6,
+        "clear_and_store_cycles": 5,
+        "hypothetical_shape_trimmed_tile_cycles": 3,
+        "cycles_spent_on_fixed_edge_padding": 9
+      }
+    },
+    {
+      "case": "bench_4x4x4",
+      "shape_mnk": [
+        4,
+        4,
+        4
+      ],
+      "array_size": 4,
+      "max_dim": 8,
+      "observed_rtl_counters": {
+        "cycles": 15,
+        "macs": 64,
+        "act_reads": 16,
+        "weight_reads": 16,
+        "output_writes": 16,
+        "tiles": 1,
+        "feed_cycles": 10,
+        "host_cycles": 126,
+        "start_to_last_result_cycles": 50,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 15,
+        "macs": 64,
+        "act_reads": 16,
+        "weight_reads": 16,
+        "output_writes": 16,
+        "tiles": 1,
+        "feed_cycles": 10
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 4.266666666666667,
+        "macs_per_host_cycle": 0.5079365079365079,
+        "macs_per_feed_cycle": 6.4,
+        "device_pe_utilization": 0.26666666666666666,
+        "feed_pe_utilization": 0.4,
+        "local_a_b_read_bytes": 32,
+        "local_c_write_bytes": 64,
+        "local_read_bytes_per_feed_cycle": 3.2,
+        "local_traffic_bytes_per_device_cycle": 6.4,
+        "projected_device_gops_at_assumed_clock": 0.8533333333333334,
+        "projected_host_gops_at_assumed_clock": 0.10158730158730159,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 640.0
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 16,
+        "peak_gops_at_assumed_clock": 3.2,
+        "peak_local_a_b_read_bytes_per_cycle": 8,
+        "peak_local_c_write_bytes_per_cycle": 16,
+        "dense_host_matrix_payload_bytes": 96,
+        "host_matrix_bus_data_bytes": 192,
+        "activation_buffer_fraction": 0.25,
+        "weight_buffer_fraction": 0.25,
+        "accumulator_buffer_fraction": 0.25,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 0,
+        "skew_and_drain_cycles": 6,
+        "clear_and_store_cycles": 5,
+        "hypothetical_shape_trimmed_tile_cycles": 15,
+        "cycles_spent_on_fixed_edge_padding": 0
+      }
+    },
+    {
+      "case": "bench_4x4x8",
+      "shape_mnk": [
+        4,
+        4,
+        8
+      ],
+      "array_size": 4,
+      "max_dim": 8,
+      "observed_rtl_counters": {
+        "cycles": 19,
+        "macs": 128,
+        "act_reads": 32,
+        "weight_reads": 32,
+        "output_writes": 16,
+        "tiles": 1,
+        "feed_cycles": 14,
+        "host_cycles": 194,
+        "start_to_last_result_cycles": 54,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 19,
+        "macs": 128,
+        "act_reads": 32,
+        "weight_reads": 32,
+        "output_writes": 16,
+        "tiles": 1,
+        "feed_cycles": 14
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 6.7368421052631575,
+        "macs_per_host_cycle": 0.6597938144329897,
+        "macs_per_feed_cycle": 9.142857142857142,
+        "device_pe_utilization": 0.42105263157894735,
+        "feed_pe_utilization": 0.5714285714285714,
+        "local_a_b_read_bytes": 64,
+        "local_c_write_bytes": 64,
+        "local_read_bytes_per_feed_cycle": 4.571428571428571,
+        "local_traffic_bytes_per_device_cycle": 6.7368421052631575,
+        "projected_device_gops_at_assumed_clock": 1.3473684210526315,
+        "projected_host_gops_at_assumed_clock": 0.1319587628865979,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 673.6842105263157
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 16,
+        "peak_gops_at_assumed_clock": 3.2,
+        "peak_local_a_b_read_bytes_per_cycle": 8,
+        "peak_local_c_write_bytes_per_cycle": 16,
+        "dense_host_matrix_payload_bytes": 128,
+        "host_matrix_bus_data_bytes": 320,
+        "activation_buffer_fraction": 0.5,
+        "weight_buffer_fraction": 0.5,
+        "accumulator_buffer_fraction": 0.25,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 0,
+        "skew_and_drain_cycles": 6,
+        "clear_and_store_cycles": 5,
+        "hypothetical_shape_trimmed_tile_cycles": 19,
+        "cycles_spent_on_fixed_edge_padding": 0
+      }
+    },
+    {
+      "case": "bench_8x8x8",
+      "shape_mnk": [
+        8,
+        8,
+        8
+      ],
+      "array_size": 4,
+      "max_dim": 8,
+      "observed_rtl_counters": {
+        "cycles": 76,
+        "macs": 512,
+        "act_reads": 128,
+        "weight_reads": 128,
+        "output_writes": 64,
+        "tiles": 4,
+        "feed_cycles": 56,
+        "host_cycles": 476,
+        "start_to_last_result_cycles": 208,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 76,
+        "macs": 512,
+        "act_reads": 128,
+        "weight_reads": 128,
+        "output_writes": 64,
+        "tiles": 4,
+        "feed_cycles": 56
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 6.7368421052631575,
+        "macs_per_host_cycle": 1.0756302521008403,
+        "macs_per_feed_cycle": 9.142857142857142,
+        "device_pe_utilization": 0.42105263157894735,
+        "feed_pe_utilization": 0.5714285714285714,
+        "local_a_b_read_bytes": 256,
+        "local_c_write_bytes": 256,
+        "local_read_bytes_per_feed_cycle": 4.571428571428571,
+        "local_traffic_bytes_per_device_cycle": 6.7368421052631575,
+        "projected_device_gops_at_assumed_clock": 1.3473684210526315,
+        "projected_host_gops_at_assumed_clock": 0.21512605042016808,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 673.6842105263157
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 16,
+        "peak_gops_at_assumed_clock": 3.2,
+        "peak_local_a_b_read_bytes_per_cycle": 8,
+        "peak_local_c_write_bytes_per_cycle": 16,
+        "dense_host_matrix_payload_bytes": 384,
+        "host_matrix_bus_data_bytes": 768,
+        "activation_buffer_fraction": 1.0,
+        "weight_buffer_fraction": 1.0,
+        "accumulator_buffer_fraction": 1.0,
+        "activation_read_amplification": 2,
+        "weight_read_amplification": 2,
+        "inactive_tile_output_slots": 0,
+        "skew_and_drain_cycles": 24,
+        "clear_and_store_cycles": 20,
+        "hypothetical_shape_trimmed_tile_cycles": 76,
+        "cycles_spent_on_fixed_edge_padding": 0
+      }
+    },
+    {
+      "case": "bench_7x5x8",
+      "shape_mnk": [
+        7,
+        5,
+        8
+      ],
+      "array_size": 4,
+      "max_dim": 8,
+      "observed_rtl_counters": {
+        "cycles": 76,
+        "macs": 280,
+        "act_reads": 112,
+        "weight_reads": 80,
+        "output_writes": 35,
+        "tiles": 4,
+        "feed_cycles": 56,
+        "host_cycles": 354,
+        "start_to_last_result_cycles": 150,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 76,
+        "macs": 280,
+        "act_reads": 112,
+        "weight_reads": 80,
+        "output_writes": 35,
+        "tiles": 4,
+        "feed_cycles": 56
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 3.6842105263157894,
+        "macs_per_host_cycle": 0.7909604519774012,
+        "macs_per_feed_cycle": 5.0,
+        "device_pe_utilization": 0.23026315789473684,
+        "feed_pe_utilization": 0.3125,
+        "local_a_b_read_bytes": 192,
+        "local_c_write_bytes": 140,
+        "local_read_bytes_per_feed_cycle": 3.4285714285714284,
+        "local_traffic_bytes_per_device_cycle": 4.368421052631579,
+        "projected_device_gops_at_assumed_clock": 0.736842105263158,
+        "projected_host_gops_at_assumed_clock": 0.1581920903954802,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 436.84210526315786
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 16,
+        "peak_gops_at_assumed_clock": 3.2,
+        "peak_local_a_b_read_bytes_per_cycle": 8,
+        "peak_local_c_write_bytes_per_cycle": 16,
+        "dense_host_matrix_payload_bytes": 236,
+        "host_matrix_bus_data_bytes": 524,
+        "activation_buffer_fraction": 0.875,
+        "weight_buffer_fraction": 0.625,
+        "accumulator_buffer_fraction": 0.546875,
+        "activation_read_amplification": 2,
+        "weight_read_amplification": 2,
+        "inactive_tile_output_slots": 29,
+        "skew_and_drain_cycles": 24,
+        "clear_and_store_cycles": 20,
+        "hypothetical_shape_trimmed_tile_cycles": 66,
+        "cycles_spent_on_fixed_edge_padding": 10
+      }
+    },
+    {
+      "case": "bench_1x1x1",
+      "shape_mnk": [
+        1,
+        1,
+        1
+      ],
+      "array_size": 8,
+      "max_dim": 8,
+      "observed_rtl_counters": {
+        "cycles": 24,
+        "macs": 1,
+        "act_reads": 1,
+        "weight_reads": 1,
+        "output_writes": 1,
+        "tiles": 1,
+        "feed_cycles": 15,
+        "host_cycles": 46,
+        "start_to_last_result_cycles": 30,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 24,
+        "macs": 1,
+        "act_reads": 1,
+        "weight_reads": 1,
+        "output_writes": 1,
+        "tiles": 1,
+        "feed_cycles": 15
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 0.041666666666666664,
+        "macs_per_host_cycle": 0.021739130434782608,
+        "macs_per_feed_cycle": 0.06666666666666667,
+        "device_pe_utilization": 0.0006510416666666666,
+        "feed_pe_utilization": 0.0010416666666666667,
+        "local_a_b_read_bytes": 2,
+        "local_c_write_bytes": 4,
+        "local_read_bytes_per_feed_cycle": 0.13333333333333333,
+        "local_traffic_bytes_per_device_cycle": 0.25,
+        "projected_device_gops_at_assumed_clock": 0.008333333333333331,
+        "projected_host_gops_at_assumed_clock": 0.004347826086956522,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 25.0
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 64,
+        "peak_gops_at_assumed_clock": 12.8,
+        "peak_local_a_b_read_bytes_per_cycle": 16,
+        "peak_local_c_write_bytes_per_cycle": 32,
+        "dense_host_matrix_payload_bytes": 6,
+        "host_matrix_bus_data_bytes": 12,
+        "activation_buffer_fraction": 0.015625,
+        "weight_buffer_fraction": 0.015625,
+        "accumulator_buffer_fraction": 0.015625,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 63,
+        "skew_and_drain_cycles": 14,
+        "clear_and_store_cycles": 9,
+        "hypothetical_shape_trimmed_tile_cycles": 3,
+        "cycles_spent_on_fixed_edge_padding": 21
+      }
+    },
+    {
+      "case": "bench_4x4x4",
+      "shape_mnk": [
+        4,
+        4,
+        4
+      ],
+      "array_size": 8,
+      "max_dim": 8,
+      "observed_rtl_counters": {
+        "cycles": 27,
+        "macs": 64,
+        "act_reads": 16,
+        "weight_reads": 16,
+        "output_writes": 16,
+        "tiles": 1,
+        "feed_cycles": 18,
+        "host_cycles": 138,
+        "start_to_last_result_cycles": 62,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 27,
+        "macs": 64,
+        "act_reads": 16,
+        "weight_reads": 16,
+        "output_writes": 16,
+        "tiles": 1,
+        "feed_cycles": 18
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 2.3703703703703702,
+        "macs_per_host_cycle": 0.463768115942029,
+        "macs_per_feed_cycle": 3.5555555555555554,
+        "device_pe_utilization": 0.037037037037037035,
+        "feed_pe_utilization": 0.05555555555555555,
+        "local_a_b_read_bytes": 32,
+        "local_c_write_bytes": 64,
+        "local_read_bytes_per_feed_cycle": 1.7777777777777777,
+        "local_traffic_bytes_per_device_cycle": 3.5555555555555554,
+        "projected_device_gops_at_assumed_clock": 0.47407407407407404,
+        "projected_host_gops_at_assumed_clock": 0.0927536231884058,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 355.55555555555554
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 64,
+        "peak_gops_at_assumed_clock": 12.8,
+        "peak_local_a_b_read_bytes_per_cycle": 16,
+        "peak_local_c_write_bytes_per_cycle": 32,
+        "dense_host_matrix_payload_bytes": 96,
+        "host_matrix_bus_data_bytes": 192,
+        "activation_buffer_fraction": 0.25,
+        "weight_buffer_fraction": 0.25,
+        "accumulator_buffer_fraction": 0.25,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 48,
+        "skew_and_drain_cycles": 14,
+        "clear_and_store_cycles": 9,
+        "hypothetical_shape_trimmed_tile_cycles": 15,
+        "cycles_spent_on_fixed_edge_padding": 12
+      }
+    },
+    {
+      "case": "bench_4x4x8",
+      "shape_mnk": [
+        4,
+        4,
+        8
+      ],
+      "array_size": 8,
+      "max_dim": 8,
+      "observed_rtl_counters": {
+        "cycles": 31,
+        "macs": 128,
+        "act_reads": 32,
+        "weight_reads": 32,
+        "output_writes": 16,
+        "tiles": 1,
+        "feed_cycles": 22,
+        "host_cycles": 206,
+        "start_to_last_result_cycles": 66,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 31,
+        "macs": 128,
+        "act_reads": 32,
+        "weight_reads": 32,
+        "output_writes": 16,
+        "tiles": 1,
+        "feed_cycles": 22
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 4.129032258064516,
+        "macs_per_host_cycle": 0.6213592233009708,
+        "macs_per_feed_cycle": 5.818181818181818,
+        "device_pe_utilization": 0.06451612903225806,
+        "feed_pe_utilization": 0.09090909090909091,
+        "local_a_b_read_bytes": 64,
+        "local_c_write_bytes": 64,
+        "local_read_bytes_per_feed_cycle": 2.909090909090909,
+        "local_traffic_bytes_per_device_cycle": 4.129032258064516,
+        "projected_device_gops_at_assumed_clock": 0.8258064516129032,
+        "projected_host_gops_at_assumed_clock": 0.12427184466019416,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 412.9032258064516
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 64,
+        "peak_gops_at_assumed_clock": 12.8,
+        "peak_local_a_b_read_bytes_per_cycle": 16,
+        "peak_local_c_write_bytes_per_cycle": 32,
+        "dense_host_matrix_payload_bytes": 128,
+        "host_matrix_bus_data_bytes": 320,
+        "activation_buffer_fraction": 0.5,
+        "weight_buffer_fraction": 0.5,
+        "accumulator_buffer_fraction": 0.25,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 48,
+        "skew_and_drain_cycles": 14,
+        "clear_and_store_cycles": 9,
+        "hypothetical_shape_trimmed_tile_cycles": 19,
+        "cycles_spent_on_fixed_edge_padding": 12
+      }
+    },
+    {
+      "case": "bench_8x8x8",
+      "shape_mnk": [
+        8,
+        8,
+        8
+      ],
+      "array_size": 8,
+      "max_dim": 8,
+      "observed_rtl_counters": {
+        "cycles": 31,
+        "macs": 512,
+        "act_reads": 64,
+        "weight_reads": 64,
+        "output_writes": 64,
+        "tiles": 1,
+        "feed_cycles": 22,
+        "host_cycles": 430,
+        "start_to_last_result_cycles": 162,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 31,
+        "macs": 512,
+        "act_reads": 64,
+        "weight_reads": 64,
+        "output_writes": 64,
+        "tiles": 1,
+        "feed_cycles": 22
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 16.516129032258064,
+        "macs_per_host_cycle": 1.1906976744186046,
+        "macs_per_feed_cycle": 23.272727272727273,
+        "device_pe_utilization": 0.25806451612903225,
+        "feed_pe_utilization": 0.36363636363636365,
+        "local_a_b_read_bytes": 128,
+        "local_c_write_bytes": 256,
+        "local_read_bytes_per_feed_cycle": 5.818181818181818,
+        "local_traffic_bytes_per_device_cycle": 12.387096774193548,
+        "projected_device_gops_at_assumed_clock": 3.303225806451613,
+        "projected_host_gops_at_assumed_clock": 0.23813953488372092,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 1238.7096774193549
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 64,
+        "peak_gops_at_assumed_clock": 12.8,
+        "peak_local_a_b_read_bytes_per_cycle": 16,
+        "peak_local_c_write_bytes_per_cycle": 32,
+        "dense_host_matrix_payload_bytes": 384,
+        "host_matrix_bus_data_bytes": 768,
+        "activation_buffer_fraction": 1.0,
+        "weight_buffer_fraction": 1.0,
+        "accumulator_buffer_fraction": 1.0,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 0,
+        "skew_and_drain_cycles": 14,
+        "clear_and_store_cycles": 9,
+        "hypothetical_shape_trimmed_tile_cycles": 31,
+        "cycles_spent_on_fixed_edge_padding": 0
+      }
+    },
+    {
+      "case": "bench_7x5x8",
+      "shape_mnk": [
+        7,
+        5,
+        8
+      ],
+      "array_size": 8,
+      "max_dim": 8,
+      "observed_rtl_counters": {
+        "cycles": 31,
+        "macs": 280,
+        "act_reads": 56,
+        "weight_reads": 40,
+        "output_writes": 35,
+        "tiles": 1,
+        "feed_cycles": 22,
+        "host_cycles": 308,
+        "start_to_last_result_cycles": 104,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 31,
+        "macs": 280,
+        "act_reads": 56,
+        "weight_reads": 40,
+        "output_writes": 35,
+        "tiles": 1,
+        "feed_cycles": 22
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 9.03225806451613,
+        "macs_per_host_cycle": 0.9090909090909091,
+        "macs_per_feed_cycle": 12.727272727272727,
+        "device_pe_utilization": 0.14112903225806453,
+        "feed_pe_utilization": 0.19886363636363635,
+        "local_a_b_read_bytes": 96,
+        "local_c_write_bytes": 140,
+        "local_read_bytes_per_feed_cycle": 4.363636363636363,
+        "local_traffic_bytes_per_device_cycle": 7.612903225806452,
+        "projected_device_gops_at_assumed_clock": 1.806451612903226,
+        "projected_host_gops_at_assumed_clock": 0.18181818181818182,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 761.2903225806452
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 64,
+        "peak_gops_at_assumed_clock": 12.8,
+        "peak_local_a_b_read_bytes_per_cycle": 16,
+        "peak_local_c_write_bytes_per_cycle": 32,
+        "dense_host_matrix_payload_bytes": 236,
+        "host_matrix_bus_data_bytes": 524,
+        "activation_buffer_fraction": 0.875,
+        "weight_buffer_fraction": 0.625,
+        "accumulator_buffer_fraction": 0.546875,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 29,
+        "skew_and_drain_cycles": 14,
+        "clear_and_store_cycles": 9,
+        "hypothetical_shape_trimmed_tile_cycles": 26,
+        "cycles_spent_on_fixed_edge_padding": 5
+      }
+    },
+    {
+      "case": "bench_1x1x1",
+      "shape_mnk": [
+        1,
+        1,
+        1
+      ],
+      "array_size": 8,
+      "max_dim": 16,
+      "observed_rtl_counters": {
+        "cycles": 24,
+        "macs": 1,
+        "act_reads": 1,
+        "weight_reads": 1,
+        "output_writes": 1,
+        "tiles": 1,
+        "feed_cycles": 15,
+        "host_cycles": 46,
+        "start_to_last_result_cycles": 30,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 24,
+        "macs": 1,
+        "act_reads": 1,
+        "weight_reads": 1,
+        "output_writes": 1,
+        "tiles": 1,
+        "feed_cycles": 15
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 0.041666666666666664,
+        "macs_per_host_cycle": 0.021739130434782608,
+        "macs_per_feed_cycle": 0.06666666666666667,
+        "device_pe_utilization": 0.0006510416666666666,
+        "feed_pe_utilization": 0.0010416666666666667,
+        "local_a_b_read_bytes": 2,
+        "local_c_write_bytes": 4,
+        "local_read_bytes_per_feed_cycle": 0.13333333333333333,
+        "local_traffic_bytes_per_device_cycle": 0.25,
+        "projected_device_gops_at_assumed_clock": 0.008333333333333331,
+        "projected_host_gops_at_assumed_clock": 0.004347826086956522,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 25.0
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 64,
+        "peak_gops_at_assumed_clock": 12.8,
+        "peak_local_a_b_read_bytes_per_cycle": 16,
+        "peak_local_c_write_bytes_per_cycle": 32,
+        "dense_host_matrix_payload_bytes": 6,
+        "host_matrix_bus_data_bytes": 12,
+        "activation_buffer_fraction": 0.00390625,
+        "weight_buffer_fraction": 0.00390625,
+        "accumulator_buffer_fraction": 0.00390625,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 63,
+        "skew_and_drain_cycles": 14,
+        "clear_and_store_cycles": 9,
+        "hypothetical_shape_trimmed_tile_cycles": 3,
+        "cycles_spent_on_fixed_edge_padding": 21
+      }
+    },
+    {
+      "case": "bench_4x4x4",
+      "shape_mnk": [
+        4,
+        4,
+        4
+      ],
+      "array_size": 8,
+      "max_dim": 16,
+      "observed_rtl_counters": {
+        "cycles": 27,
+        "macs": 64,
+        "act_reads": 16,
+        "weight_reads": 16,
+        "output_writes": 16,
+        "tiles": 1,
+        "feed_cycles": 18,
+        "host_cycles": 138,
+        "start_to_last_result_cycles": 62,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 27,
+        "macs": 64,
+        "act_reads": 16,
+        "weight_reads": 16,
+        "output_writes": 16,
+        "tiles": 1,
+        "feed_cycles": 18
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 2.3703703703703702,
+        "macs_per_host_cycle": 0.463768115942029,
+        "macs_per_feed_cycle": 3.5555555555555554,
+        "device_pe_utilization": 0.037037037037037035,
+        "feed_pe_utilization": 0.05555555555555555,
+        "local_a_b_read_bytes": 32,
+        "local_c_write_bytes": 64,
+        "local_read_bytes_per_feed_cycle": 1.7777777777777777,
+        "local_traffic_bytes_per_device_cycle": 3.5555555555555554,
+        "projected_device_gops_at_assumed_clock": 0.47407407407407404,
+        "projected_host_gops_at_assumed_clock": 0.0927536231884058,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 355.55555555555554
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 64,
+        "peak_gops_at_assumed_clock": 12.8,
+        "peak_local_a_b_read_bytes_per_cycle": 16,
+        "peak_local_c_write_bytes_per_cycle": 32,
+        "dense_host_matrix_payload_bytes": 96,
+        "host_matrix_bus_data_bytes": 192,
+        "activation_buffer_fraction": 0.0625,
+        "weight_buffer_fraction": 0.0625,
+        "accumulator_buffer_fraction": 0.0625,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 48,
+        "skew_and_drain_cycles": 14,
+        "clear_and_store_cycles": 9,
+        "hypothetical_shape_trimmed_tile_cycles": 15,
+        "cycles_spent_on_fixed_edge_padding": 12
+      }
+    },
+    {
+      "case": "bench_4x4x8",
+      "shape_mnk": [
+        4,
+        4,
+        8
+      ],
+      "array_size": 8,
+      "max_dim": 16,
+      "observed_rtl_counters": {
+        "cycles": 31,
+        "macs": 128,
+        "act_reads": 32,
+        "weight_reads": 32,
+        "output_writes": 16,
+        "tiles": 1,
+        "feed_cycles": 22,
+        "host_cycles": 206,
+        "start_to_last_result_cycles": 66,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 31,
+        "macs": 128,
+        "act_reads": 32,
+        "weight_reads": 32,
+        "output_writes": 16,
+        "tiles": 1,
+        "feed_cycles": 22
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 4.129032258064516,
+        "macs_per_host_cycle": 0.6213592233009708,
+        "macs_per_feed_cycle": 5.818181818181818,
+        "device_pe_utilization": 0.06451612903225806,
+        "feed_pe_utilization": 0.09090909090909091,
+        "local_a_b_read_bytes": 64,
+        "local_c_write_bytes": 64,
+        "local_read_bytes_per_feed_cycle": 2.909090909090909,
+        "local_traffic_bytes_per_device_cycle": 4.129032258064516,
+        "projected_device_gops_at_assumed_clock": 0.8258064516129032,
+        "projected_host_gops_at_assumed_clock": 0.12427184466019416,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 412.9032258064516
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 64,
+        "peak_gops_at_assumed_clock": 12.8,
+        "peak_local_a_b_read_bytes_per_cycle": 16,
+        "peak_local_c_write_bytes_per_cycle": 32,
+        "dense_host_matrix_payload_bytes": 128,
+        "host_matrix_bus_data_bytes": 320,
+        "activation_buffer_fraction": 0.125,
+        "weight_buffer_fraction": 0.125,
+        "accumulator_buffer_fraction": 0.0625,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 48,
+        "skew_and_drain_cycles": 14,
+        "clear_and_store_cycles": 9,
+        "hypothetical_shape_trimmed_tile_cycles": 19,
+        "cycles_spent_on_fixed_edge_padding": 12
+      }
+    },
+    {
+      "case": "bench_8x8x8",
+      "shape_mnk": [
+        8,
+        8,
+        8
+      ],
+      "array_size": 8,
+      "max_dim": 16,
+      "observed_rtl_counters": {
+        "cycles": 31,
+        "macs": 512,
+        "act_reads": 64,
+        "weight_reads": 64,
+        "output_writes": 64,
+        "tiles": 1,
+        "feed_cycles": 22,
+        "host_cycles": 430,
+        "start_to_last_result_cycles": 162,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 31,
+        "macs": 512,
+        "act_reads": 64,
+        "weight_reads": 64,
+        "output_writes": 64,
+        "tiles": 1,
+        "feed_cycles": 22
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 16.516129032258064,
+        "macs_per_host_cycle": 1.1906976744186046,
+        "macs_per_feed_cycle": 23.272727272727273,
+        "device_pe_utilization": 0.25806451612903225,
+        "feed_pe_utilization": 0.36363636363636365,
+        "local_a_b_read_bytes": 128,
+        "local_c_write_bytes": 256,
+        "local_read_bytes_per_feed_cycle": 5.818181818181818,
+        "local_traffic_bytes_per_device_cycle": 12.387096774193548,
+        "projected_device_gops_at_assumed_clock": 3.303225806451613,
+        "projected_host_gops_at_assumed_clock": 0.23813953488372092,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 1238.7096774193549
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 64,
+        "peak_gops_at_assumed_clock": 12.8,
+        "peak_local_a_b_read_bytes_per_cycle": 16,
+        "peak_local_c_write_bytes_per_cycle": 32,
+        "dense_host_matrix_payload_bytes": 384,
+        "host_matrix_bus_data_bytes": 768,
+        "activation_buffer_fraction": 0.25,
+        "weight_buffer_fraction": 0.25,
+        "accumulator_buffer_fraction": 0.25,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 0,
+        "skew_and_drain_cycles": 14,
+        "clear_and_store_cycles": 9,
+        "hypothetical_shape_trimmed_tile_cycles": 31,
+        "cycles_spent_on_fixed_edge_padding": 0
+      }
+    },
+    {
+      "case": "bench_7x5x8",
+      "shape_mnk": [
+        7,
+        5,
+        8
+      ],
+      "array_size": 8,
+      "max_dim": 16,
+      "observed_rtl_counters": {
+        "cycles": 31,
+        "macs": 280,
+        "act_reads": 56,
+        "weight_reads": 40,
+        "output_writes": 35,
+        "tiles": 1,
+        "feed_cycles": 22,
+        "host_cycles": 308,
+        "start_to_last_result_cycles": 104,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 31,
+        "macs": 280,
+        "act_reads": 56,
+        "weight_reads": 40,
+        "output_writes": 35,
+        "tiles": 1,
+        "feed_cycles": 22
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 9.03225806451613,
+        "macs_per_host_cycle": 0.9090909090909091,
+        "macs_per_feed_cycle": 12.727272727272727,
+        "device_pe_utilization": 0.14112903225806453,
+        "feed_pe_utilization": 0.19886363636363635,
+        "local_a_b_read_bytes": 96,
+        "local_c_write_bytes": 140,
+        "local_read_bytes_per_feed_cycle": 4.363636363636363,
+        "local_traffic_bytes_per_device_cycle": 7.612903225806452,
+        "projected_device_gops_at_assumed_clock": 1.806451612903226,
+        "projected_host_gops_at_assumed_clock": 0.18181818181818182,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 761.2903225806452
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 64,
+        "peak_gops_at_assumed_clock": 12.8,
+        "peak_local_a_b_read_bytes_per_cycle": 16,
+        "peak_local_c_write_bytes_per_cycle": 32,
+        "dense_host_matrix_payload_bytes": 236,
+        "host_matrix_bus_data_bytes": 524,
+        "activation_buffer_fraction": 0.21875,
+        "weight_buffer_fraction": 0.15625,
+        "accumulator_buffer_fraction": 0.13671875,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 29,
+        "skew_and_drain_cycles": 14,
+        "clear_and_store_cycles": 9,
+        "hypothetical_shape_trimmed_tile_cycles": 26,
+        "cycles_spent_on_fixed_edge_padding": 5
+      }
+    },
+    {
+      "case": "bench_8x8x16",
+      "shape_mnk": [
+        8,
+        8,
+        16
+      ],
+      "array_size": 8,
+      "max_dim": 16,
+      "observed_rtl_counters": {
+        "cycles": 39,
+        "macs": 1024,
+        "act_reads": 128,
+        "weight_reads": 128,
+        "output_writes": 64,
+        "tiles": 1,
+        "feed_cycles": 30,
+        "host_cycles": 694,
+        "start_to_last_result_cycles": 170,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 39,
+        "macs": 1024,
+        "act_reads": 128,
+        "weight_reads": 128,
+        "output_writes": 64,
+        "tiles": 1,
+        "feed_cycles": 30
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 26.256410256410255,
+        "macs_per_host_cycle": 1.4755043227665705,
+        "macs_per_feed_cycle": 34.13333333333333,
+        "device_pe_utilization": 0.41025641025641024,
+        "feed_pe_utilization": 0.5333333333333333,
+        "local_a_b_read_bytes": 256,
+        "local_c_write_bytes": 256,
+        "local_read_bytes_per_feed_cycle": 8.533333333333333,
+        "local_traffic_bytes_per_device_cycle": 13.128205128205128,
+        "projected_device_gops_at_assumed_clock": 5.25128205128205,
+        "projected_host_gops_at_assumed_clock": 0.29510086455331414,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 1312.8205128205127
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 64,
+        "peak_gops_at_assumed_clock": 12.8,
+        "peak_local_a_b_read_bytes_per_cycle": 16,
+        "peak_local_c_write_bytes_per_cycle": 32,
+        "dense_host_matrix_payload_bytes": 512,
+        "host_matrix_bus_data_bytes": 1280,
+        "activation_buffer_fraction": 0.5,
+        "weight_buffer_fraction": 0.5,
+        "accumulator_buffer_fraction": 0.25,
+        "activation_read_amplification": 1,
+        "weight_read_amplification": 1,
+        "inactive_tile_output_slots": 0,
+        "skew_and_drain_cycles": 14,
+        "clear_and_store_cycles": 9,
+        "hypothetical_shape_trimmed_tile_cycles": 39,
+        "cycles_spent_on_fixed_edge_padding": 0
+      }
+    },
+    {
+      "case": "bench_15x13x16",
+      "shape_mnk": [
+        15,
+        13,
+        16
+      ],
+      "array_size": 8,
+      "max_dim": 16,
+      "observed_rtl_counters": {
+        "cycles": 156,
+        "macs": 3120,
+        "act_reads": 480,
+        "weight_reads": 416,
+        "output_writes": 195,
+        "tiles": 4,
+        "feed_cycles": 120,
+        "host_cycles": 1458,
+        "start_to_last_result_cycles": 550,
+        "response_stall_cycles": 0
+      },
+      "analytical_expected_counters": {
+        "cycles": 156,
+        "macs": 3120,
+        "act_reads": 480,
+        "weight_reads": 416,
+        "output_writes": 195,
+        "tiles": 4,
+        "feed_cycles": 120
+      },
+      "derived_from_counters": {
+        "macs_per_device_cycle": 20.0,
+        "macs_per_host_cycle": 2.139917695473251,
+        "macs_per_feed_cycle": 26.0,
+        "device_pe_utilization": 0.3125,
+        "feed_pe_utilization": 0.40625,
+        "local_a_b_read_bytes": 896,
+        "local_c_write_bytes": 780,
+        "local_read_bytes_per_feed_cycle": 7.466666666666667,
+        "local_traffic_bytes_per_device_cycle": 10.743589743589743,
+        "projected_device_gops_at_assumed_clock": 4.0,
+        "projected_host_gops_at_assumed_clock": 0.4279835390946502,
+        "projected_local_bandwidth_mb_per_s_at_assumed_clock": 1074.3589743589744
+      },
+      "analytical": {
+        "peak_macs_per_cycle": 64,
+        "peak_gops_at_assumed_clock": 12.8,
+        "peak_local_a_b_read_bytes_per_cycle": 16,
+        "peak_local_c_write_bytes_per_cycle": 32,
+        "dense_host_matrix_payload_bytes": 1228,
+        "host_matrix_bus_data_bytes": 2572,
+        "activation_buffer_fraction": 0.9375,
+        "weight_buffer_fraction": 0.8125,
+        "accumulator_buffer_fraction": 0.76171875,
+        "activation_read_amplification": 2,
+        "weight_read_amplification": 2,
+        "inactive_tile_output_slots": 61,
+        "skew_and_drain_cycles": 56,
+        "clear_and_store_cycles": 36,
+        "hypothetical_shape_trimmed_tile_cycles": 146,
+        "cycles_spent_on_fixed_edge_padding": 10
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "case": "bench_1x1x1",
+      "shape_mnk": [
+        1,
+        1,
+        1
+      ],
+      "max_dim": 8,
+      "device_cycle_speedup_8x8_over_4x4": 0.5,
+      "host_cycle_speedup_8x8_over_4x4": 0.7391304347826086
+    },
+    {
+      "case": "bench_4x4x4",
+      "shape_mnk": [
+        4,
+        4,
+        4
+      ],
+      "max_dim": 8,
+      "device_cycle_speedup_8x8_over_4x4": 0.5555555555555556,
+      "host_cycle_speedup_8x8_over_4x4": 0.9130434782608695
+    },
+    {
+      "case": "bench_4x4x8",
+      "shape_mnk": [
+        4,
+        4,
+        8
+      ],
+      "max_dim": 8,
+      "device_cycle_speedup_8x8_over_4x4": 0.6129032258064516,
+      "host_cycle_speedup_8x8_over_4x4": 0.941747572815534
+    },
+    {
+      "case": "bench_8x8x8",
+      "shape_mnk": [
+        8,
+        8,
+        8
+      ],
+      "max_dim": 8,
+      "device_cycle_speedup_8x8_over_4x4": 2.4516129032258065,
+      "host_cycle_speedup_8x8_over_4x4": 1.1069767441860465
+    },
+    {
+      "case": "bench_7x5x8",
+      "shape_mnk": [
+        7,
+        5,
+        8
+      ],
+      "max_dim": 8,
+      "device_cycle_speedup_8x8_over_4x4": 2.4516129032258065,
+      "host_cycle_speedup_8x8_over_4x4": 1.1493506493506493
+    }
+  ],
+  "physical_platform": "nangate45",
+  "physical_corner": "typical",
+  "physical_configurations": [
+    {
+      "array_size": 4,
+      "max_dim": 8,
+      "stage": "finish",
+      "detailed_route": {
+        "status": "completed",
+        "optimization_iterations": [
+          {
+            "index": 0,
+            "violations": 11225
+          },
+          {
+            "index": 1,
+            "violations": 3929
+          },
+          {
+            "index": 2,
+            "violations": 3394
+          },
+          {
+            "index": 3,
+            "violations": 117
+          },
+          {
+            "index": 4,
+            "violations": 4
+          },
+          {
+            "index": 5,
+            "violations": 0
+          }
+        ]
+      },
+      "final_outputs": {
+        "extracted_sta": true,
+        "gds_generated": true,
+        "gds_hierarchy_checked": true,
+        "klayout_drc_completed": true
+      },
+      "stage_estimates": {
+        "place": {
+          "source_report": "3_5_place_dp.json",
+          "timing_model": "placement parasitics",
+          "cell_count": 48094,
+          "cell_area_um2": 91289.1,
+          "die_area_um2": 241926,
+          "setup_worst_slack_ns": 0.183216,
+          "hold_worst_slack_ns": 0.0417151,
+          "setup_total_negative_slack_ns": 0,
+          "hold_total_negative_slack_ns": 0,
+          "setup_clock_skew_ns": null,
+          "power_activity_propagation_converged": false
+        },
+        "cts": {
+          "source_report": "4_1_cts.json",
+          "timing_model": "placement parasitics, propagated clock",
+          "cell_count": 49455,
+          "cell_area_um2": 92749.4,
+          "die_area_um2": 241926,
+          "setup_worst_slack_ns": 0.190977,
+          "hold_worst_slack_ns": 0.000807604,
+          "setup_total_negative_slack_ns": 0,
+          "hold_total_negative_slack_ns": 0,
+          "setup_clock_skew_ns": 0.130345,
+          "power_activity_propagation_converged": false
+        },
+        "global_route": {
+          "source_report": "5_1_grt.json",
+          "timing_model": "global-route parasitics, propagated clock",
+          "cell_count": 49489,
+          "cell_area_um2": 92790.6,
+          "die_area_um2": 241926,
+          "setup_worst_slack_ns": 0.180081,
+          "hold_worst_slack_ns": 0.00073061,
+          "setup_total_negative_slack_ns": 0,
+          "hold_total_negative_slack_ns": 0,
+          "setup_clock_skew_ns": 0.131398,
+          "power_activity_propagation_converged": false,
+          "global_wirelength_um": 1104531
+        }
+      },
+      "target_period_ns": 5.0,
+      "target_frequency_mhz": 200.0,
+      "synth_cell_count": 49228,
+      "synth_cell_area_um2": 92875.8,
+      "routed_cell_count": 49489,
+      "routed_cell_area_um2": 92790.6,
+      "filler_cell_count": 64191,
+      "total_placed_instance_count": 113680,
+      "die_area_um2": 241926,
+      "core_area_um2": 231288,
+      "routed_stdcell_utilization": 0.40119,
+      "setup_worst_slack_ns": 0.184211,
+      "setup_wns_ns": 0,
+      "setup_total_negative_slack_ns": 0,
+      "hold_worst_slack_ns": 0.0167827,
+      "hold_total_negative_slack_ns": 0,
+      "setup_violation_count": 0,
+      "hold_violation_count": 0,
+      "estimated_fmax_mhz": 207.64999999999998,
+      "estimated_power_mw": null,
+      "power_activity_propagation_converged": false,
+      "route_drc_violations": 0,
+      "routed_wirelength_um": 766229,
+      "router_antenna_net_violations": 0,
+      "router_antenna_pin_violations": 0,
+      "klayout_drc_value_count": 161,
+      "klayout_drc_item_count": 23,
+      "klayout_drc_items_by_category": {
+        "METAL2_ANTENNA": 10,
+        "METAL3_ANTENNA": 5,
+        "METAL5_ANTENNA": 7,
+        "METAL6_ANTENNA": 1
+      },
+      "cts_repair_lec_passed": true,
+      "synthesis_to_final_lec_passed": true
+    },
+    {
+      "array_size": 8,
+      "max_dim": 8,
+      "stage": "finish",
+      "detailed_route": {
+        "status": "completed",
+        "optimization_iterations": [
+          {
+            "index": 0,
+            "violations": 23377
+          },
+          {
+            "index": 1,
+            "violations": 8045
+          },
+          {
+            "index": 2,
+            "violations": 7129
+          },
+          {
+            "index": 3,
+            "violations": 199
+          },
+          {
+            "index": 4,
+            "violations": 1
+          },
+          {
+            "index": 5,
+            "violations": 1
+          },
+          {
+            "index": 6,
+            "violations": 0
+          }
+        ]
+      },
+      "final_outputs": {
+        "extracted_sta": true,
+        "gds_generated": true,
+        "gds_hierarchy_checked": true,
+        "klayout_drc_completed": true
+      },
+      "stage_estimates": {
+        "place": {
+          "source_report": "3_5_place_dp.json",
+          "timing_model": "placement parasitics",
+          "cell_count": 101664,
+          "cell_area_um2": 186493,
+          "die_area_um2": 487309,
+          "setup_worst_slack_ns": 0.0750284,
+          "hold_worst_slack_ns": 0.0412446,
+          "setup_total_negative_slack_ns": 0,
+          "hold_total_negative_slack_ns": 0,
+          "setup_clock_skew_ns": null,
+          "power_activity_propagation_converged": false
+        },
+        "cts": {
+          "source_report": "4_1_cts.json",
+          "timing_model": "placement parasitics, propagated clock",
+          "cell_count": 103872,
+          "cell_area_um2": 188856,
+          "die_area_um2": 487309,
+          "setup_worst_slack_ns": 0.0516627,
+          "hold_worst_slack_ns": 0.000468625,
+          "setup_total_negative_slack_ns": 0,
+          "hold_total_negative_slack_ns": 0,
+          "setup_clock_skew_ns": 0.130532,
+          "power_activity_propagation_converged": false
+        },
+        "global_route": {
+          "source_report": "5_1_grt.json",
+          "timing_model": "global-route parasitics, propagated clock",
+          "cell_count": 103914,
+          "cell_area_um2": 188910,
+          "die_area_um2": 487309,
+          "setup_worst_slack_ns": 0.0590044,
+          "hold_worst_slack_ns": 0.00127737,
+          "setup_total_negative_slack_ns": 0,
+          "hold_total_negative_slack_ns": 0,
+          "setup_clock_skew_ns": 0.131681,
+          "power_activity_propagation_converged": false,
+          "global_wirelength_um": 2385906
+        }
+      },
+      "target_period_ns": 5.0,
+      "target_frequency_mhz": 200.0,
+      "synth_cell_count": 104734,
+      "synth_cell_area_um2": 189380,
+      "routed_cell_count": 103914,
+      "routed_cell_area_um2": 188910,
+      "filler_cell_count": 138185,
+      "total_placed_instance_count": 242099,
+      "die_area_um2": 487309,
+      "core_area_um2": 472794,
+      "routed_stdcell_utilization": 0.399561,
+      "setup_worst_slack_ns": 0.026287,
+      "setup_wns_ns": 0,
+      "setup_total_negative_slack_ns": 0,
+      "hold_worst_slack_ns": 0.0301648,
+      "hold_total_negative_slack_ns": 0,
+      "setup_violation_count": 0,
+      "hold_violation_count": 0,
+      "estimated_fmax_mhz": 201.057,
+      "estimated_power_mw": null,
+      "power_activity_propagation_converged": false,
+      "route_drc_violations": 0,
+      "routed_wirelength_um": 1681531,
+      "router_antenna_net_violations": 0,
+      "router_antenna_pin_violations": 0,
+      "klayout_drc_value_count": 22,
+      "klayout_drc_item_count": 4,
+      "klayout_drc_items_by_category": {
+        "METAL1.5": 1,
+        "METAL5_ANTENNA": 1,
+        "METAL6_ANTENNA": 2
+      },
+      "cts_repair_lec_passed": true,
+      "synthesis_to_final_lec_passed": true
+    }
+  ],
+  "post_route_estimates": [
+    {
+      "array_size": 4,
+      "max_dim": 8,
+      "stage": "finish",
+      "routed_cell_area_um2": 92790.6,
+      "estimated_fmax_mhz": 207.64999999999998,
+      "setup_and_hold_met_at_target": true,
+      "router_drc_clean": true,
+      "target_frequency_mhz": 200.0,
+      "estimated_8x8x8_gops_at_target": 2.694736842105263,
+      "estimated_8x8x8_gops_at_target_per_routed_mm2": 29.041054181191445,
+      "estimated_peak_gops_at_post_route_fmax": 6.644799999999999,
+      "estimated_peak_gops_per_routed_mm2": 71.61070194610228,
+      "estimated_8x8x8_gops_at_post_route_fmax": 2.797810526315789,
+      "estimated_8x8x8_gops_per_routed_mm2": 30.15187450362201
+    },
+    {
+      "array_size": 8,
+      "max_dim": 8,
+      "stage": "finish",
+      "routed_cell_area_um2": 188910,
+      "estimated_fmax_mhz": 201.057,
+      "setup_and_hold_met_at_target": true,
+      "router_drc_clean": true,
+      "target_frequency_mhz": 200.0,
+      "estimated_8x8x8_gops_at_target": 6.606451612903226,
+      "estimated_8x8x8_gops_at_target_per_routed_mm2": 34.97142349744972,
+      "estimated_peak_gops_at_post_route_fmax": 25.735295999999998,
+      "estimated_peak_gops_per_routed_mm2": 136.23045894870575,
+      "estimated_8x8x8_gops_at_post_route_fmax": 6.64136670967742,
+      "estimated_8x8x8_gops_per_routed_mm2": 35.15624747063374
+    }
+  ],
+  "physical_scaling": [
+    {
+      "max_dim": 8,
+      "synth_cell_area_um2_ratio_8x8_over_4x4": 2.0390672274155377,
+      "routed_cell_area_um2_ratio_8x8_over_4x4": 2.0358743234767314,
+      "estimated_fmax_mhz_ratio_8x8_over_4x4": 0.9682494582229714,
+      "estimated_8x8x8_gops_at_post_route_fmax_ratio_8x8_over_4x4": 2.3737728653208334,
+      "estimated_8x8x8_gops_per_routed_mm2_ratio_8x8_over_4x4": 1.1659722007137756,
+      "estimated_8x8x8_gops_at_target_ratio_8x8_over_4x4": 2.4516129032258065,
+      "estimated_8x8x8_gops_at_target_per_routed_mm2_ratio_8x8_over_4x4": 1.2042064065325528
+    }
+  ],
+  "sources": {
+    "rtl_simulation": "results/verification/regression.json",
+    "physical_estimates": "results/physical/metrics.json"
+  }
+}

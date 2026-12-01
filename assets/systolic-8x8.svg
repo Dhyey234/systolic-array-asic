@@ -1,0 +1,363 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1090 833" role="img" aria-labelledby="title description">
+<title id="title">Operand wavefront in a 8×8 mesh</title>
+<desc id="description">Each cell shows the FEED step when its first product (k = 0) is accumulated.</desc>
+<defs><marker id="tip" viewBox="0 0 7 7" refX="6.5" refY="3.5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="context-stroke"/></marker></defs>
+<rect width="1090" height="833" rx="20" fill="#0a1724"/>
+<text x="37" y="45" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start">Operand wavefront in a 8×8 mesh</text>
+<text x="38" y="73" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Each cell shows the FEED step when its first product (k = 0) is accumulated.</text>
+<path d="M38 89H1052" stroke="#35526a"/>
+<text x="269" y="124" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">W column 0</text>
+<text x="269" y="146" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">skew 0</text>
+<polyline points="269,154 269,181" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="375" y="124" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">W column 1</text>
+<text x="375" y="146" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">skew 1</text>
+<polyline points="375,154 375,181" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="481" y="124" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">W column 2</text>
+<text x="481" y="146" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">skew 2</text>
+<polyline points="481,154 481,181" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="587" y="124" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">W column 3</text>
+<text x="587" y="146" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">skew 3</text>
+<polyline points="587,154 587,181" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="693" y="124" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">W column 4</text>
+<text x="693" y="146" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">skew 4</text>
+<polyline points="693,154 693,181" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="799" y="124" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">W column 5</text>
+<text x="799" y="146" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">skew 5</text>
+<polyline points="799,154 799,181" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="905" y="124" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">W column 6</text>
+<text x="905" y="146" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">skew 6</text>
+<polyline points="905,154 905,181" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="1011" y="124" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">W column 7</text>
+<text x="1011" y="146" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">skew 7</text>
+<polyline points="1011,154 1011,181" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="40" y="204" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">A row 0</text>
+<text x="126" y="204" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">skew 0</text>
+<polyline points="192,206 232,206" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="232" y="181" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="269" y="203" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 0,0</text>
+<text x="269" y="220" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 0</text>
+<polyline points="269,231 269,253" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="306,206 338,206" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="338" y="181" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="375" y="203" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 0,1</text>
+<text x="375" y="220" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 1</text>
+<polyline points="375,231 375,253" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="412,206 444,206" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="444" y="181" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="481" y="203" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 0,2</text>
+<text x="481" y="220" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 2</text>
+<polyline points="481,231 481,253" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="518,206 550,206" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="550" y="181" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="587" y="203" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 0,3</text>
+<text x="587" y="220" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 3</text>
+<polyline points="587,231 587,253" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="624,206 656,206" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="656" y="181" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="693" y="203" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 0,4</text>
+<text x="693" y="220" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 4</text>
+<polyline points="693,231 693,253" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="730,206 762,206" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="762" y="181" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="799" y="203" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 0,5</text>
+<text x="799" y="220" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 5</text>
+<polyline points="799,231 799,253" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="836,206 868,206" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="868" y="181" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="905" y="203" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 0,6</text>
+<text x="905" y="220" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 6</text>
+<polyline points="905,231 905,253" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="942,206 974,206" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="974" y="181" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="1011" y="203" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 0,7</text>
+<text x="1011" y="220" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 7</text>
+<polyline points="1011,231 1011,253" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="40" y="276" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">A row 1</text>
+<text x="126" y="276" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">skew 1</text>
+<polyline points="192,278 232,278" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="232" y="253" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="269" y="275" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 1,0</text>
+<text x="269" y="292" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 1</text>
+<polyline points="269,303 269,325" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="306,278 338,278" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="338" y="253" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="375" y="275" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 1,1</text>
+<text x="375" y="292" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 2</text>
+<polyline points="375,303 375,325" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="412,278 444,278" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="444" y="253" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="481" y="275" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 1,2</text>
+<text x="481" y="292" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 3</text>
+<polyline points="481,303 481,325" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="518,278 550,278" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="550" y="253" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="587" y="275" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 1,3</text>
+<text x="587" y="292" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 4</text>
+<polyline points="587,303 587,325" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="624,278 656,278" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="656" y="253" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="693" y="275" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 1,4</text>
+<text x="693" y="292" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 5</text>
+<polyline points="693,303 693,325" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="730,278 762,278" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="762" y="253" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="799" y="275" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 1,5</text>
+<text x="799" y="292" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 6</text>
+<polyline points="799,303 799,325" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="836,278 868,278" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="868" y="253" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="905" y="275" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 1,6</text>
+<text x="905" y="292" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 7</text>
+<polyline points="905,303 905,325" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="942,278 974,278" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="974" y="253" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="1011" y="275" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 1,7</text>
+<text x="1011" y="292" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 8</text>
+<polyline points="1011,303 1011,325" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="40" y="348" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">A row 2</text>
+<text x="126" y="348" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">skew 2</text>
+<polyline points="192,350 232,350" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="232" y="325" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="269" y="347" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 2,0</text>
+<text x="269" y="364" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 2</text>
+<polyline points="269,375 269,397" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="306,350 338,350" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="338" y="325" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="375" y="347" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 2,1</text>
+<text x="375" y="364" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 3</text>
+<polyline points="375,375 375,397" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="412,350 444,350" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="444" y="325" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="481" y="347" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 2,2</text>
+<text x="481" y="364" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 4</text>
+<polyline points="481,375 481,397" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="518,350 550,350" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="550" y="325" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="587" y="347" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 2,3</text>
+<text x="587" y="364" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 5</text>
+<polyline points="587,375 587,397" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="624,350 656,350" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="656" y="325" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="693" y="347" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 2,4</text>
+<text x="693" y="364" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 6</text>
+<polyline points="693,375 693,397" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="730,350 762,350" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="762" y="325" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="799" y="347" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 2,5</text>
+<text x="799" y="364" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 7</text>
+<polyline points="799,375 799,397" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="836,350 868,350" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="868" y="325" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="905" y="347" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 2,6</text>
+<text x="905" y="364" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 8</text>
+<polyline points="905,375 905,397" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="942,350 974,350" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="974" y="325" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="1011" y="347" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 2,7</text>
+<text x="1011" y="364" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 9</text>
+<polyline points="1011,375 1011,397" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="40" y="420" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">A row 3</text>
+<text x="126" y="420" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">skew 3</text>
+<polyline points="192,422 232,422" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="232" y="397" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="269" y="419" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 3,0</text>
+<text x="269" y="436" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 3</text>
+<polyline points="269,447 269,469" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="306,422 338,422" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="338" y="397" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="375" y="419" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 3,1</text>
+<text x="375" y="436" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 4</text>
+<polyline points="375,447 375,469" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="412,422 444,422" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="444" y="397" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="481" y="419" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 3,2</text>
+<text x="481" y="436" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 5</text>
+<polyline points="481,447 481,469" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="518,422 550,422" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="550" y="397" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="587" y="419" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 3,3</text>
+<text x="587" y="436" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 6</text>
+<polyline points="587,447 587,469" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="624,422 656,422" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="656" y="397" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="693" y="419" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 3,4</text>
+<text x="693" y="436" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 7</text>
+<polyline points="693,447 693,469" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="730,422 762,422" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="762" y="397" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="799" y="419" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 3,5</text>
+<text x="799" y="436" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 8</text>
+<polyline points="799,447 799,469" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="836,422 868,422" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="868" y="397" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="905" y="419" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 3,6</text>
+<text x="905" y="436" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 9</text>
+<polyline points="905,447 905,469" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="942,422 974,422" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="974" y="397" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="1011" y="419" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 3,7</text>
+<text x="1011" y="436" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 10</text>
+<polyline points="1011,447 1011,469" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="40" y="492" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">A row 4</text>
+<text x="126" y="492" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">skew 4</text>
+<polyline points="192,494 232,494" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="232" y="469" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="269" y="491" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 4,0</text>
+<text x="269" y="508" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 4</text>
+<polyline points="269,519 269,541" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="306,494 338,494" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="338" y="469" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="375" y="491" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 4,1</text>
+<text x="375" y="508" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 5</text>
+<polyline points="375,519 375,541" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="412,494 444,494" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="444" y="469" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="481" y="491" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 4,2</text>
+<text x="481" y="508" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 6</text>
+<polyline points="481,519 481,541" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="518,494 550,494" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="550" y="469" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="587" y="491" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 4,3</text>
+<text x="587" y="508" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 7</text>
+<polyline points="587,519 587,541" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="624,494 656,494" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="656" y="469" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="693" y="491" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 4,4</text>
+<text x="693" y="508" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 8</text>
+<polyline points="693,519 693,541" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="730,494 762,494" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="762" y="469" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="799" y="491" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 4,5</text>
+<text x="799" y="508" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 9</text>
+<polyline points="799,519 799,541" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="836,494 868,494" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="868" y="469" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="905" y="491" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 4,6</text>
+<text x="905" y="508" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 10</text>
+<polyline points="905,519 905,541" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="942,494 974,494" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="974" y="469" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="1011" y="491" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 4,7</text>
+<text x="1011" y="508" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 11</text>
+<polyline points="1011,519 1011,541" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="40" y="564" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">A row 5</text>
+<text x="126" y="564" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">skew 5</text>
+<polyline points="192,566 232,566" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="232" y="541" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="269" y="563" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 5,0</text>
+<text x="269" y="580" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 5</text>
+<polyline points="269,591 269,613" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="306,566 338,566" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="338" y="541" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="375" y="563" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 5,1</text>
+<text x="375" y="580" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 6</text>
+<polyline points="375,591 375,613" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="412,566 444,566" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="444" y="541" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="481" y="563" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 5,2</text>
+<text x="481" y="580" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 7</text>
+<polyline points="481,591 481,613" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="518,566 550,566" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="550" y="541" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="587" y="563" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 5,3</text>
+<text x="587" y="580" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 8</text>
+<polyline points="587,591 587,613" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="624,566 656,566" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="656" y="541" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="693" y="563" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 5,4</text>
+<text x="693" y="580" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 9</text>
+<polyline points="693,591 693,613" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="730,566 762,566" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="762" y="541" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="799" y="563" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 5,5</text>
+<text x="799" y="580" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 10</text>
+<polyline points="799,591 799,613" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="836,566 868,566" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="868" y="541" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="905" y="563" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 5,6</text>
+<text x="905" y="580" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 11</text>
+<polyline points="905,591 905,613" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="942,566 974,566" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="974" y="541" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="1011" y="563" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 5,7</text>
+<text x="1011" y="580" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 12</text>
+<polyline points="1011,591 1011,613" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="40" y="636" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">A row 6</text>
+<text x="126" y="636" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">skew 6</text>
+<polyline points="192,638 232,638" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="232" y="613" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="269" y="635" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 6,0</text>
+<text x="269" y="652" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 6</text>
+<polyline points="269,663 269,685" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="306,638 338,638" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="338" y="613" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="375" y="635" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 6,1</text>
+<text x="375" y="652" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 7</text>
+<polyline points="375,663 375,685" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="412,638 444,638" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="444" y="613" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="481" y="635" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 6,2</text>
+<text x="481" y="652" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 8</text>
+<polyline points="481,663 481,685" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="518,638 550,638" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="550" y="613" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="587" y="635" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 6,3</text>
+<text x="587" y="652" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 9</text>
+<polyline points="587,663 587,685" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="624,638 656,638" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="656" y="613" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="693" y="635" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 6,4</text>
+<text x="693" y="652" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 10</text>
+<polyline points="693,663 693,685" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="730,638 762,638" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="762" y="613" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="799" y="635" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 6,5</text>
+<text x="799" y="652" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 11</text>
+<polyline points="799,663 799,685" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="836,638 868,638" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="868" y="613" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="905" y="635" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 6,6</text>
+<text x="905" y="652" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 12</text>
+<polyline points="905,663 905,685" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="942,638 974,638" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="974" y="613" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="1011" y="635" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 6,7</text>
+<text x="1011" y="652" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 13</text>
+<polyline points="1011,663 1011,685" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="40" y="708" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">A row 7</text>
+<text x="126" y="708" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">skew 7</text>
+<polyline points="192,710 232,710" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="232" y="685" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="269" y="707" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 7,0</text>
+<text x="269" y="724" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 7</text>
+<polyline points="306,710 338,710" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="338" y="685" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="375" y="707" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 7,1</text>
+<text x="375" y="724" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 8</text>
+<polyline points="412,710 444,710" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="444" y="685" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="481" y="707" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 7,2</text>
+<text x="481" y="724" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 9</text>
+<polyline points="518,710 550,710" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="550" y="685" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="587" y="707" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 7,3</text>
+<text x="587" y="724" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 10</text>
+<polyline points="624,710 656,710" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="656" y="685" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="693" y="707" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 7,4</text>
+<text x="693" y="724" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 11</text>
+<polyline points="730,710 762,710" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="762" y="685" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="799" y="707" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 7,5</text>
+<text x="799" y="724" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 12</text>
+<polyline points="836,710 868,710" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="868" y="685" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="905" y="707" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 7,6</text>
+<text x="905" y="724" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 13</text>
+<polyline points="942,710 974,710" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="974" y="685" width="74" height="50" rx="9" fill="#10283a" stroke="#617d98"/>
+<text x="1011" y="707" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">PE 7,7</text>
+<text x="1011" y="724" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">step 14</text>
+<text x="40" y="785" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">For any sample k, matching operands meet at step k + row + column.</text>
+<text x="40" y="808" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start">The far corner sees the last pair at step K − 1 + 14.</text>
+</svg>

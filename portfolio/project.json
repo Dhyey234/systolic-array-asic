@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "slug": "siltmac",
+  "name": "INT8 Systolic Array Accelerator",
+  "headline": "A banked INT8 systolic accelerator in SystemVerilog",
+  "summary": "Output-stationary 4×4 and 8×8 SystemVerilog arrays with INT32 accumulation, bias, ReLU, and rounded saturating requantization. Independent Python modeling, Verilator verification and an OpenROAD Nangate45 flow accompany the RTL.",
+  "attribution": "Agent-assisted design, implementation, verification and documentation.",
+  "technologies": [
+    "SystemVerilog",
+    "Python",
+    "Verilator",
+    "Yosys/Slang",
+    "OpenROAD",
+    "Nangate45"
+  ],
+  "benchmarks_file": "benchmarks.json",
+  "visuals": [
+    {
+      "src": "architecture.svg",
+      "alt": "INT8 Systolic Array Accelerator host, banked scratchpad, tile scheduler and processing array"
+    },
+    {
+      "src": "assets/pe.svg",
+      "alt": "Signed INT8 processing element and its local INT32 accumulator"
+    },
+    {
+      "src": "assets/memory.svg",
+      "alt": "Scratchpad bank addresses in the 4×4 reference configuration"
+    },
+    {
+      "src": "assets/schedule.svg",
+      "alt": "Cycle schedule for one K=4 tile on a 4×4 array"
+    },
+    {
+      "src": "assets/systolic.svg",
+      "alt": "Operand wavefront through a 4×4 processing array"
+    },
+    {
+      "src": "assets/systolic-8x8.svg",
+      "alt": "Operand wavefront through an 8×8 processing array"
+    },
+    {
+      "src": "assets/implementation-flow.svg",
+      "alt": "INT8 Systolic Array Accelerator checkpoint sequence from mapped cells to GDSII and stream DRC"
+    },
+    {
+      "src": "assets/waveform.svg",
+      "alt": "RTL simulation trace of one 4×4×4 tile"
+    },
+    {
+      "src": "assets/throughput.svg",
+      "alt": "Observed RTL throughput in useful MACs per busy cycle"
+    },
+    {
+      "src": "assets/utilization.svg",
+      "alt": "Processing-element utilization across matrix shapes"
+    },
+    {
+      "src": "assets/area-performance.svg",
+      "alt": "Routed cell area and throughput projected from static timing"
+    }
+  ],
+  "verification": {
+    "provenance": "Verilator RTL simulation",
+    "source": "results/verification/regression.json",
+    "seed": 1618033,
+    "matrix_operations": 347,
+    "output_words_compared": 13116,
+    "mutants_detected": 2,
+    "classifier_samples": 8,
+    "classifier_correct": 8
+  },
+  "selected_benchmarks": {
+    "provenance": "Measured device-busy counters in Verilator RTL simulation, matched MAX_DIM=8",
+    "source": "results/benchmarks.json",
+    "measurements": [
+      {
+        "array_size": 4,
+        "shape_mnk": [
+          4,
+          4,
+          4
+        ],
+        "busy_cycles": 15,
+        "useful_macs_per_cycle": 4.266666666666667
+      },
+      {
+        "array_size": 4,
+        "shape_mnk": [
+          8,
+          8,
+          8
+        ],
+        "busy_cycles": 76,
+        "useful_macs_per_cycle": 6.7368421052631575
+      },
+      {
+        "array_size": 8,
+        "shape_mnk": [
+          4,
+          4,
+          4
+        ],
+        "busy_cycles": 27,
+        "useful_macs_per_cycle": 2.3703703703703702
+      },
+      {
+        "array_size": 8,
+        "shape_mnk": [
+          8,
+          8,
+          8
+        ],
+        "busy_cycles": 31,
+        "useful_macs_per_cycle": 16.516129032258064
+      }
+    ]
+  },
+  "implementation": {
+    "provenance": "OpenROAD/Yosys Nangate45 physical implementation estimates",
+    "source": "results/physical/metrics.json",
+    "baseline_archive_revision": "fab02099825b1a6d515290b6cb8510e8d71404b4",
+    "refinement_source": "results/physical/refinement/8x8-oai221-x2/summary.json",
+    "activity_power_documentation": "docs/REFINEMENT.md#activity-derived-power",
+    "platform": "nangate45",
+    "corner": "typical",
+    "power_note": "Baseline vectorless activity did not converge. The separate trace estimates use baseline netlists.",
+    "configurations": [
+      {
+        "array_size": 4,
+        "max_dim": 8,
+        "stage": "finish",
+        "target_period_ns": 5.0,
+        "synth_cell_count": 49228,
+        "synth_cell_area_um2": 92875.8,
+        "cts_repair_lec_passed": true,
+        "routed_cell_area_um2": 92790.6,
+        "setup_worst_slack_ns": 0.184211,
+        "hold_worst_slack_ns": 0.0167827,
+        "estimated_fmax_mhz": 207.64999999999998,
+        "detailed_route_status": "completed",
+        "routed_stdcell_utilization": 0.40119,
+        "final_outputs": {
+          "extracted_sta": true,
+          "gds_generated": true,
+          "gds_hierarchy_checked": true,
+          "klayout_drc_completed": true
+        },
+        "router_drc_violations": 0,
+        "klayout_drc_items": 23,
+        "synthesis_to_final_lec_passed": true,
+        "global_route": {
+          "source_report": "5_1_grt.json",
+          "timing_model": "global-route parasitics, propagated clock",
+          "cell_count": 49489,
+          "cell_area_um2": 92790.6,
+          "die_area_um2": 241926,
+          "setup_worst_slack_ns": 0.180081,
+          "hold_worst_slack_ns": 0.00073061,
+          "setup_total_negative_slack_ns": 0,
+          "hold_total_negative_slack_ns": 0,
+          "setup_clock_skew_ns": 0.131398,
+          "power_activity_propagation_converged": false,
+          "global_wirelength_um": 1104531
+        },
+        "estimated_power_mw": null
+      },
+      {
+        "array_size": 8,
+        "max_dim": 8,
+        "stage": "finish",
+        "target_period_ns": 5.0,
+        "synth_cell_count": 104734,
+        "synth_cell_area_um2": 189380,
+        "cts_repair_lec_passed": true,
+        "routed_cell_area_um2": 188910,
+        "setup_worst_slack_ns": 0.026287,
+        "hold_worst_slack_ns": 0.0301648,
+        "estimated_fmax_mhz": 201.057,
+        "detailed_route_status": "completed",
+        "routed_stdcell_utilization": 0.399561,
+        "final_outputs": {
+          "extracted_sta": true,
+          "gds_generated": true,
+          "gds_hierarchy_checked": true,
+          "klayout_drc_completed": true
+        },
+        "router_drc_violations": 0,
+        "klayout_drc_items": 4,
+        "synthesis_to_final_lec_passed": true,
+        "global_route": {
+          "source_report": "5_1_grt.json",
+          "timing_model": "global-route parasitics, propagated clock",
+          "cell_count": 103914,
+          "cell_area_um2": 188910,
+          "die_area_um2": 487309,
+          "setup_worst_slack_ns": 0.0590044,
+          "hold_worst_slack_ns": 0.00127737,
+          "setup_total_negative_slack_ns": 0,
+          "hold_total_negative_slack_ns": 0,
+          "setup_clock_skew_ns": 0.131681,
+          "power_activity_propagation_converged": false,
+          "global_wirelength_um": 2385906
+        },
+        "estimated_power_mw": null
+      }
+    ]
+  },
+  "reproduce": [
+    "make setup",
+    "make test-mutations",
+    "make setup-pd",
+    "physical_design/run.sh 4 finish",
+    "physical_design/run.sh 4 drc",
+    "physical_design/run.sh 8 finish",
+    "physical_design/run.sh 8 drc",
+    "make physical-metrics",
+    "make benchmarks"
+  ],
+  "resume_bullet_suggestions": [
+    "INT8 Systolic Array Accelerator implements an agent-assisted configurable output-stationary systolic mesh, banked scratchpad, ready/valid host interface and fused fixed-point epilogue.",
+    "The RTL regression covered 347 complete matrix operations and 13,116 output words across 4×4 and 8×8 RTL configurations using a bit-exact Python oracle.",
+    "The hardware counters record matrix shape sensitivity. The 8×8×8 workload took 76 busy cycles on 4×4 and 31 on 8×8 in Verilator.",
+    "Both baseline array sizes reached routed layout. The project recorded extracted timing and cell area, and reported router and independent stream DRC results."
+  ]
+}

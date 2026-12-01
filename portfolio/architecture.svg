@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 525" role="img" aria-labelledby="title description">
+<title id="title">INT8 systolic accelerator architecture</title>
+<desc id="description">4×4 or 8×8 mesh · signed INT8 operands · INT32 accumulation</desc>
+<defs><marker id="tip" viewBox="0 0 7 7" refX="6.5" refY="3.5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="context-stroke"/></marker></defs>
+<rect width="1040" height="525" rx="20" fill="#0a1724"/>
+<text x="37" y="45" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start">INT8 systolic accelerator architecture</text>
+<text x="38" y="73" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">4×4 or 8×8 mesh · signed INT8 operands · INT32 accumulation</text>
+<path d="M38 89H1002" stroke="#35526a"/>
+<rect x="40" y="132" width="218" height="69" rx="9" fill="#10283a" stroke="#80b7ff"/>
+<text x="53" y="158" fill="#80b7ff" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Word-mapped host</text>
+<text x="53" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Ready/valid + 32-bit words</text>
+<rect x="333" y="132" width="285" height="69" rx="9" fill="#10283a" stroke="#80b7ff"/>
+<text x="346" y="158" fill="#80b7ff" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Control and scheduling</text>
+<text x="346" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Mapped access, tile FSM, counters</text>
+<rect x="716" y="132" width="282" height="69" rx="9" fill="#10283a" stroke="#c6a8ff"/>
+<text x="729" y="158" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Bias banks</text>
+<text x="729" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">One INT32 word per column</text>
+<rect x="40" y="242" width="218" height="67" rx="9" fill="#10283a" stroke="#57d9c3"/>
+<text x="53" y="268" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Activation banks</text>
+<text x="53" y="289" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">One INT8 per active bank</text>
+<rect x="40" y="345" width="218" height="67" rx="9" fill="#10283a" stroke="#ffcd80"/>
+<text x="53" y="371" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Weight banks</text>
+<text x="53" y="392" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">One INT8 per active bank</text>
+<rect x="333" y="270" width="285" height="122" rx="9" fill="#10283a" stroke="#57d9c3"/>
+<text x="346" y="296" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Systolic mesh</text>
+<text x="346" y="317" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Skew registers + 16 or 64 PEs</text>
+<text x="347" y="354" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start">One K slice per injection clock</text>
+<text x="347" y="375" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start">INT32 partial sums stay in each PE</text>
+<rect x="716" y="270" width="282" height="71" rx="9" fill="#10283a" stroke="#c6a8ff"/>
+<text x="729" y="296" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Column postprocessing</text>
+<text x="729" y="317" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Bias → ReLU → requantize</text>
+<rect x="716" y="393" width="282" height="71" rx="9" fill="#10283a" stroke="#c6a8ff"/>
+<text x="729" y="419" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Result banks</text>
+<text x="729" y="440" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">One output row written per cycle</text>
+<polyline points="258,166 333,166" fill="none" stroke="#80b7ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="333,185 258,185" fill="none" stroke="#80b7ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="476,201 476,270" fill="none" stroke="#80b7ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" stroke-dasharray="5 5"/>
+<polyline points="258,274 288,274 288,303 333,303" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="258,376 288,376 288,356 333,356" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="618,305 716,305" fill="none" stroke="#c6a8ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="856,201 856,270" fill="none" stroke="#c6a8ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="856,341 856,393" fill="none" stroke="#c6a8ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="365,201 365,218 24,218 24,376 40,376" fill="none" stroke="#80b7ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="24,274 40,274" fill="none" stroke="#80b7ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="618,165 716,165" fill="none" stroke="#80b7ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="998,428 1016,428 1016,108 560,108 560,132" fill="none" stroke="#80b7ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="712" y="104" fill="#80b7ff" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Result readback after DONE</text>
+<text x="40" y="494" fill="#80b7ff" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Solid blue paths carry host reads and writes through the controller.</text>
+<text x="40" y="512" fill="#80b7ff" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">The dashed path marks mesh clear and step control.</text>
+</svg>

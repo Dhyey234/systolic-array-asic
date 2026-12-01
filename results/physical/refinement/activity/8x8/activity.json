@@ -1,0 +1,60 @@
+{
+  "array_size": 8,
+  "max_dim": 8,
+  "shape_mnk": [
+    8,
+    8,
+    8
+  ],
+  "seed": 1618033,
+  "clock_period_ns": 5,
+  "vcd_scope": "TOP/accelerator",
+  "vcd_tick_ps": 100,
+  "netlist_sha256": "a472f68cd737ca4d4b3a5408cd736641f2095d70af7015def42b7730d8d660a7",
+  "spef_sha256": "94ff521d7a980b5a7f2410f55c9d5b563542e055c3928bdcb387a61d530a4685",
+  "verilator": "Verilator 5.055 devel rev v5.054-449-g0697660a6 (mod)",
+  "workloads": [
+    {
+      "name": "raw",
+      "flags": 0,
+      "duration_ns": 2232.5,
+      "vcd_sha256": "2d8f0397d74b5a737b3e4f4ae8a6c4c10575d142cd4e21050bf556f554c6dcb4",
+      "oracle_vectors_sha256": "4d5496588c7de76e4906353ebb212ba65230321cccb528d025964b71e43403ad",
+      "annotation_pins": {
+        "vcd": 372939,
+        "unannotated": 812
+      },
+      "power_watts": {
+        "internal": 0.01126464,
+        "switching": 0.0040630582,
+        "leakage": 0.0035186904,
+        "total": 0.018846389
+      },
+      "estimated_window_energy_nj": 42.0745634425,
+      "oracle_result": "PASS raw 8 8 8 31 512 64 64 64 1 22 430 162 0",
+      "activity_convergence_warning": false
+    },
+    {
+      "name": "fused",
+      "flags": 7,
+      "duration_ns": 2312.5,
+      "vcd_sha256": "80c6e41bbbc80fc7dd4fbdd4c366ef7774a5891a134ac3319b52cd4620b4617f",
+      "oracle_vectors_sha256": "641eaab1d341e8756d3b45827b2d5290a0ce968f1a02ccc7e0fc9385050380d0",
+      "annotation_pins": {
+        "vcd": 372939,
+        "unannotated": 812
+      },
+      "power_watts": {
+        "internal": 0.011742515,
+        "switching": 0.0040591252,
+        "leakage": 0.0035120014,
+        "total": 0.019313641
+      },
+      "estimated_window_energy_nj": 44.662794812499996,
+      "oracle_result": "PASS fused 8 8 8 31 512 64 64 64 1 22 446 162 0",
+      "activity_convergence_warning": false
+    }
+  ],
+  "checkpoint_revision": "fab02099825b1a6d515290b6cb8510e8d71404b4",
+  "analysis_revision": "bd82257e2dabb93d879edc5515bf31c711e21895"
+}

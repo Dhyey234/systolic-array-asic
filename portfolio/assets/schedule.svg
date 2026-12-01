@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 442" role="img" aria-labelledby="title description">
+<title id="title">Single-tile cycle schedule</title>
+<desc id="description">4×4 array, K = 4 · interval starts on the cycle after START is accepted</desc>
+<defs><marker id="tip" viewBox="0 0 7 7" refX="6.5" refY="3.5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="context-stroke"/></marker></defs>
+<rect width="1050" height="442" rx="20" fill="#0a1724"/>
+<text x="37" y="45" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start">Single-tile cycle schedule</text>
+<text x="38" y="73" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">4×4 array, K = 4 · interval starts on the cycle after START is accepted</text>
+<path d="M38 89H1012" stroke="#35526a"/>
+<rect x="209" y="124" width="48" height="30" rx="5" fill="#80b7ff" stroke="#80b7ff"/>
+<text x="233.0" y="144" fill="#0a1724" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Clear</text>
+<rect x="261" y="124" width="204" height="30" rx="5" fill="#57d9c3" stroke="#57d9c3"/>
+<text x="363.0" y="144" fill="#0a1724" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Inject 4 slices</text>
+<rect x="469" y="124" width="308" height="30" rx="5" fill="#ffcd80" stroke="#ffcd80"/>
+<text x="623.0" y="144" fill="#0a1724" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Drain 6 steps</text>
+<rect x="781" y="124" width="204" height="30" rx="5" fill="#c6a8ff" stroke="#c6a8ff"/>
+<text x="883.0" y="144" fill="#0a1724" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Write 4 rows</text>
+<text x="233" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<text x="285" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">1</text>
+<text x="337" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">2</text>
+<text x="389" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">3</text>
+<text x="441" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">4</text>
+<text x="493" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">5</text>
+<text x="545" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">6</text>
+<text x="597" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">7</text>
+<text x="649" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">8</text>
+<text x="701" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">9</text>
+<text x="753" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">10</text>
+<text x="805" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">11</text>
+<text x="857" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">12</text>
+<text x="909" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">13</text>
+<text x="961" y="179" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">14</text>
+<text x="40" y="217" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">A / W injection</text>
+<rect x="209" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="261" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#57d9c3"/>
+<text x="285" y="217" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k0</text>
+<rect x="313" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#57d9c3"/>
+<text x="337" y="217" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k1</text>
+<rect x="365" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#57d9c3"/>
+<text x="389" y="217" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k2</text>
+<rect x="417" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#57d9c3"/>
+<text x="441" y="217" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k3</text>
+<rect x="469" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="521" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="573" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="625" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="677" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="729" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="781" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="833" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="885" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="937" y="197" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<text x="40" y="256" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">PE (0,0) MAC</text>
+<rect x="209" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="261" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#57d9c3"/>
+<text x="285" y="256" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k0</text>
+<rect x="313" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#57d9c3"/>
+<text x="337" y="256" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k1</text>
+<rect x="365" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#57d9c3"/>
+<text x="389" y="256" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k2</text>
+<rect x="417" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#57d9c3"/>
+<text x="441" y="256" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k3</text>
+<rect x="469" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="521" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="573" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="625" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="677" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="729" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="781" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="833" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="885" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="937" y="236" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<text x="40" y="295" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">PE (1,2) MAC</text>
+<rect x="209" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="261" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="313" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="365" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="417" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#ffcd80"/>
+<text x="441" y="295" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k0</text>
+<rect x="469" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#ffcd80"/>
+<text x="493" y="295" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k1</text>
+<rect x="521" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#ffcd80"/>
+<text x="545" y="295" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k2</text>
+<rect x="573" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#ffcd80"/>
+<text x="597" y="295" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k3</text>
+<rect x="625" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="677" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="729" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="781" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="833" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="885" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="937" y="275" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<text x="40" y="334" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">PE (3,3) MAC</text>
+<rect x="209" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="261" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="313" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="365" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="417" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="469" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="521" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="573" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#ffcd80"/>
+<text x="597" y="334" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k0</text>
+<rect x="625" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#ffcd80"/>
+<text x="649" y="334" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k1</text>
+<rect x="677" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#ffcd80"/>
+<text x="701" y="334" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k2</text>
+<rect x="729" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#ffcd80"/>
+<text x="753" y="334" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">k3</text>
+<rect x="781" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="833" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="885" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="937" y="314" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<text x="40" y="373" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Result bank write</text>
+<rect x="209" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="261" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="313" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="365" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="417" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="469" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="521" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="573" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="625" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="677" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="729" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#35526a"/>
+<rect x="781" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#c6a8ff"/>
+<text x="805" y="373" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">r0</text>
+<rect x="833" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#c6a8ff"/>
+<text x="857" y="373" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">r1</text>
+<rect x="885" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#c6a8ff"/>
+<text x="909" y="373" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">r2</text>
+<rect x="937" y="353" width="48" height="30" rx="4" fill="#10283a" stroke="#c6a8ff"/>
+<text x="961" y="373" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="middle">r3</text>
+<text x="40" y="418" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">15 busy cycles   =   1 clear   +   4 injection   +   6 drain   +   4 writeback</text>
+</svg>

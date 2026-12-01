@@ -1,0 +1,703 @@
+{
+  "schema_version": 1,
+  "provenance": "Verilator RTL simulation",
+  "seed": 1618033,
+  "random_cases_per_configuration": 8,
+  "rtl_sha256": "1868b5c3f97470d8cd377191295f36d44d136d0dd503bfc049af859153963303",
+  "status": "passed",
+  "configurations": [
+    {
+      "array_size": 8,
+      "max_dim": 32,
+      "operation_count": 29,
+      "outputs_compared": 4065,
+      "coverage": {
+        "m": {
+          "1": 6,
+          "2": 3,
+          "4": 2,
+          "8": 5,
+          "7": 1,
+          "15": 1,
+          "9": 2,
+          "32": 1,
+          "24": 1,
+          "3": 1,
+          "12": 1,
+          "13": 1,
+          "14": 2,
+          "11": 1,
+          "30": 1
+        },
+        "n": {
+          "2": 2,
+          "1": 5,
+          "4": 5,
+          "8": 4,
+          "5": 1,
+          "13": 1,
+          "9": 2,
+          "32": 1,
+          "20": 1,
+          "7": 1,
+          "18": 1,
+          "28": 1,
+          "23": 1,
+          "16": 1,
+          "12": 1,
+          "26": 1
+        },
+        "k": {
+          "2": 1,
+          "1": 10,
+          "4": 2,
+          "8": 5,
+          "16": 2,
+          "32": 3,
+          "13": 2,
+          "31": 1,
+          "19": 1,
+          "24": 1,
+          "18": 1
+        },
+        "row_tiles": {
+          "1": 18,
+          "2": 8,
+          "4": 2,
+          "3": 1
+        },
+        "column_tiles": {
+          "1": 18,
+          "2": 5,
+          "4": 3,
+          "3": 3
+        },
+        "output_boundary": {
+          "row_tail_column_tail": 20,
+          "row_full_column_full": 4,
+          "row_tail_column_full": 2,
+          "row_full_column_tail": 3
+        },
+        "response_backpressure_observed": {
+          "false": 16,
+          "true": 13
+        },
+        "flags": {
+          "0": 13,
+          "1": 3,
+          "3": 2,
+          "4": 4,
+          "7": 3,
+          "2": 1,
+          "5": 2,
+          "6": 1
+        },
+        "shift": {
+          "1": 1,
+          "0": 2,
+          "31": 3,
+          "30": 1,
+          "24": 1,
+          "4": 1,
+          "28": 1
+        },
+        "multiplier_sign": {
+          "1": 7,
+          "-1": 2,
+          "0": 1
+        },
+        "stress_mode": {
+          "false": 16,
+          "true": 13
+        }
+      },
+      "cases": [
+        {
+          "name": "signed_limits",
+          "shape": [
+            1,
+            2,
+            2
+          ],
+          "cycles": 25,
+          "macs": 4,
+          "act_reads": 2,
+          "weight_reads": 4,
+          "output_writes": 2,
+          "tiles": 1,
+          "feed_cycles": 16,
+          "host_cycles": 56,
+          "start_to_last_result_cycles": 32,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "wrap_positive",
+          "shape": [
+            1,
+            1,
+            1
+          ],
+          "cycles": 24,
+          "macs": 1,
+          "act_reads": 1,
+          "weight_reads": 1,
+          "output_writes": 1,
+          "tiles": 1,
+          "feed_cycles": 15,
+          "host_cycles": 48,
+          "start_to_last_result_cycles": 30,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "wrap_negative",
+          "shape": [
+            1,
+            1,
+            1
+          ],
+          "cycles": 24,
+          "macs": 1,
+          "act_reads": 1,
+          "weight_reads": 1,
+          "output_writes": 1,
+          "tiles": 1,
+          "feed_cycles": 15,
+          "host_cycles": 48,
+          "start_to_last_result_cycles": 30,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "relu_after_wrap",
+          "shape": [
+            1,
+            1,
+            1
+          ],
+          "cycles": 24,
+          "macs": 1,
+          "act_reads": 1,
+          "weight_reads": 1,
+          "output_writes": 1,
+          "tiles": 1,
+          "feed_cycles": 15,
+          "host_cycles": 48,
+          "start_to_last_result_cycles": 30,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "round_ties_away",
+          "shape": [
+            2,
+            4,
+            1
+          ],
+          "cycles": 24,
+          "macs": 8,
+          "act_reads": 2,
+          "weight_reads": 4,
+          "output_writes": 8,
+          "tiles": 1,
+          "feed_cycles": 15,
+          "host_cycles": 68,
+          "start_to_last_result_cycles": 44,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "saturate_int8",
+          "shape": [
+            2,
+            2,
+            1
+          ],
+          "cycles": 24,
+          "macs": 4,
+          "act_reads": 2,
+          "weight_reads": 2,
+          "output_writes": 4,
+          "tiles": 1,
+          "feed_cycles": 15,
+          "host_cycles": 56,
+          "start_to_last_result_cycles": 36,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "negative_multiplier",
+          "shape": [
+            2,
+            4,
+            1
+          ],
+          "cycles": 24,
+          "macs": 8,
+          "act_reads": 2,
+          "weight_reads": 4,
+          "output_writes": 8,
+          "tiles": 1,
+          "feed_cycles": 15,
+          "host_cycles": 68,
+          "start_to_last_result_cycles": 44,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "zero_result",
+          "shape": [
+            1,
+            1,
+            1
+          ],
+          "cycles": 24,
+          "macs": 1,
+          "act_reads": 1,
+          "weight_reads": 1,
+          "output_writes": 1,
+          "tiles": 1,
+          "feed_cycles": 15,
+          "host_cycles": 54,
+          "start_to_last_result_cycles": 30,
+          "response_stall_cycles": 7
+        },
+        {
+          "name": "bench_1x1x1",
+          "shape": [
+            1,
+            1,
+            1
+          ],
+          "cycles": 24,
+          "macs": 1,
+          "act_reads": 1,
+          "weight_reads": 1,
+          "output_writes": 1,
+          "tiles": 1,
+          "feed_cycles": 15,
+          "host_cycles": 46,
+          "start_to_last_result_cycles": 30,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "bench_4x4x4",
+          "shape": [
+            4,
+            4,
+            4
+          ],
+          "cycles": 27,
+          "macs": 64,
+          "act_reads": 16,
+          "weight_reads": 16,
+          "output_writes": 16,
+          "tiles": 1,
+          "feed_cycles": 18,
+          "host_cycles": 138,
+          "start_to_last_result_cycles": 62,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "bench_4x4x8",
+          "shape": [
+            4,
+            4,
+            8
+          ],
+          "cycles": 31,
+          "macs": 128,
+          "act_reads": 32,
+          "weight_reads": 32,
+          "output_writes": 16,
+          "tiles": 1,
+          "feed_cycles": 22,
+          "host_cycles": 206,
+          "start_to_last_result_cycles": 66,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "bench_8x8x8",
+          "shape": [
+            8,
+            8,
+            8
+          ],
+          "cycles": 31,
+          "macs": 512,
+          "act_reads": 64,
+          "weight_reads": 64,
+          "output_writes": 64,
+          "tiles": 1,
+          "feed_cycles": 22,
+          "host_cycles": 430,
+          "start_to_last_result_cycles": 162,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "bench_7x5x8",
+          "shape": [
+            7,
+            5,
+            8
+          ],
+          "cycles": 31,
+          "macs": 280,
+          "act_reads": 56,
+          "weight_reads": 40,
+          "output_writes": 35,
+          "tiles": 1,
+          "feed_cycles": 22,
+          "host_cycles": 308,
+          "start_to_last_result_cycles": 104,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "bench_8x8x16",
+          "shape": [
+            8,
+            8,
+            16
+          ],
+          "cycles": 39,
+          "macs": 1024,
+          "act_reads": 128,
+          "weight_reads": 128,
+          "output_writes": 64,
+          "tiles": 1,
+          "feed_cycles": 30,
+          "host_cycles": 694,
+          "start_to_last_result_cycles": 170,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "bench_15x13x16",
+          "shape": [
+            15,
+            13,
+            16
+          ],
+          "cycles": 156,
+          "macs": 3120,
+          "act_reads": 480,
+          "weight_reads": 416,
+          "output_writes": 195,
+          "tiles": 4,
+          "feed_cycles": 120,
+          "host_cycles": 1458,
+          "start_to_last_result_cycles": 550,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "tail_row",
+          "shape": [
+            9,
+            8,
+            1
+          ],
+          "cycles": 48,
+          "macs": 72,
+          "act_reads": 9,
+          "weight_reads": 16,
+          "output_writes": 72,
+          "tiles": 2,
+          "feed_cycles": 30,
+          "host_cycles": 334,
+          "start_to_last_result_cycles": 280,
+          "response_stall_cycles": 87
+        },
+        {
+          "name": "tail_column",
+          "shape": [
+            8,
+            9,
+            1
+          ],
+          "cycles": 48,
+          "macs": 72,
+          "act_reads": 16,
+          "weight_reads": 9,
+          "output_writes": 72,
+          "tiles": 2,
+          "feed_cycles": 30,
+          "host_cycles": 347,
+          "start_to_last_result_cycles": 284,
+          "response_stall_cycles": 79
+        },
+        {
+          "name": "tail_both",
+          "shape": [
+            9,
+            9,
+            32
+          ],
+          "cycles": 220,
+          "macs": 2592,
+          "act_reads": 576,
+          "weight_reads": 576,
+          "output_writes": 81,
+          "tiles": 4,
+          "feed_cycles": 184,
+          "host_cycles": 2243,
+          "start_to_last_result_cycles": 460,
+          "response_stall_cycles": 591
+        },
+        {
+          "name": "full_memory",
+          "shape": [
+            32,
+            32,
+            32
+          ],
+          "cycles": 880,
+          "macs": 32768,
+          "act_reads": 4096,
+          "weight_reads": 4096,
+          "output_writes": 1024,
+          "tiles": 16,
+          "feed_cycles": 736,
+          "host_cycles": 10164,
+          "start_to_last_result_cycles": 4012,
+          "response_stall_cycles": 2587
+        },
+        {
+          "name": "random_000",
+          "shape": [
+            24,
+            20,
+            13
+          ],
+          "cycles": 324,
+          "macs": 6240,
+          "act_reads": 936,
+          "weight_reads": 780,
+          "output_writes": 480,
+          "tiles": 9,
+          "feed_cycles": 243,
+          "host_cycles": 3427,
+          "start_to_last_result_cycles": 1701,
+          "response_stall_cycles": 776
+        },
+        {
+          "name": "random_001",
+          "shape": [
+            3,
+            7,
+            32
+          ],
+          "cycles": 55,
+          "macs": 672,
+          "act_reads": 96,
+          "weight_reads": 224,
+          "output_writes": 21,
+          "tiles": 1,
+          "feed_cycles": 46,
+          "host_cycles": 1126,
+          "start_to_last_result_cycles": 127,
+          "response_stall_cycles": 263
+        },
+        {
+          "name": "random_002",
+          "shape": [
+            12,
+            18,
+            31
+          ],
+          "cycles": 324,
+          "macs": 6696,
+          "act_reads": 1116,
+          "weight_reads": 1116,
+          "output_writes": 216,
+          "tiles": 6,
+          "feed_cycles": 270,
+          "host_cycles": 3846,
+          "start_to_last_result_cycles": 976,
+          "response_stall_cycles": 1015
+        },
+        {
+          "name": "random_003",
+          "shape": [
+            13,
+            28,
+            19
+          ],
+          "cycles": 336,
+          "macs": 6916,
+          "act_reads": 988,
+          "weight_reads": 1064,
+          "output_writes": 364,
+          "tiles": 8,
+          "feed_cycles": 264,
+          "host_cycles": 3792,
+          "start_to_last_result_cycles": 1411,
+          "response_stall_cycles": 918
+        },
+        {
+          "name": "random_004",
+          "shape": [
+            14,
+            23,
+            4
+          ],
+          "cycles": 162,
+          "macs": 1288,
+          "act_reads": 168,
+          "weight_reads": 184,
+          "output_writes": 322,
+          "tiles": 6,
+          "feed_cycles": 108,
+          "host_cycles": 1659,
+          "start_to_last_result_cycles": 1188,
+          "response_stall_cycles": 452
+        },
+        {
+          "name": "random_005",
+          "shape": [
+            11,
+            16,
+            13
+          ],
+          "cycles": 144,
+          "macs": 2288,
+          "act_reads": 286,
+          "weight_reads": 416,
+          "output_writes": 176,
+          "tiles": 4,
+          "feed_cycles": 108,
+          "host_cycles": 1746,
+          "start_to_last_result_cycles": 653,
+          "response_stall_cycles": 409
+        },
+        {
+          "name": "random_006",
+          "shape": [
+            30,
+            12,
+            24
+          ],
+          "cycles": 376,
+          "macs": 8640,
+          "act_reads": 1440,
+          "weight_reads": 1152,
+          "output_writes": 360,
+          "tiles": 8,
+          "feed_cycles": 304,
+          "host_cycles": 4509,
+          "start_to_last_result_cycles": 1469,
+          "response_stall_cycles": 1091
+        },
+        {
+          "name": "random_007",
+          "shape": [
+            14,
+            26,
+            18
+          ],
+          "cycles": 328,
+          "macs": 6552,
+          "act_reads": 1008,
+          "weight_reads": 936,
+          "output_writes": 364,
+          "tiles": 8,
+          "feed_cycles": 256,
+          "host_cycles": 3710,
+          "start_to_last_result_cycles": 1414,
+          "response_stall_cycles": 936
+        },
+        {
+          "name": "nn_layer_1",
+          "shape": [
+            8,
+            8,
+            8
+          ],
+          "cycles": 31,
+          "macs": 512,
+          "act_reads": 64,
+          "weight_reads": 64,
+          "output_writes": 64,
+          "tiles": 1,
+          "feed_cycles": 22,
+          "host_cycles": 446,
+          "start_to_last_result_cycles": 162,
+          "response_stall_cycles": 0
+        },
+        {
+          "name": "nn_layer_2",
+          "shape": [
+            8,
+            4,
+            8
+          ],
+          "cycles": 31,
+          "macs": 256,
+          "act_reads": 64,
+          "weight_reads": 32,
+          "output_writes": 32,
+          "tiles": 1,
+          "feed_cycles": 22,
+          "host_cycles": 310,
+          "start_to_last_result_cycles": 98,
+          "response_stall_cycles": 0
+        }
+      ],
+      "protocol": {
+        "simultaneous_response_and_request": 1,
+        "directed_blocked_response_cycles": 5,
+        "reset_during_compute_and_held_response": 1
+      },
+      "completion_checks": true,
+      "nn": {
+        "provenance": "RTL Verilator simulation with actual layer 1 outputs reused in layer 2",
+        "predictions": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        "labels": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        "matched_labels": 8,
+        "samples": 8
+      },
+      "verilator_coverage": {
+        "raw_file": "build/verification/a8-d32/coverage.dat",
+        "line_points": {
+          "accelerator.sv": {
+            "hit": 84,
+            "total": 85
+          },
+          "pe.sv": {
+            "hit": 10,
+            "total": 10
+          },
+          "postprocess.sv": {
+            "hit": 3,
+            "total": 3
+          },
+          "systolic_array.sv": {
+            "hit": 9,
+            "total": 9
+          }
+        },
+        "interface_cover_hits": {
+          "response_request_swap": 1,
+          "stalled_response": 9216
+        }
+      },
+      "unit_checks": {
+        "pe": 132,
+        "systolic_array": 5184,
+        "postprocess": 2048
+      }
+    }
+  ],
+  "mutations": [],
+  "verilator": "Verilator 5.055 devel rev v5.054-449-g0697660a6 (mod)"
+}

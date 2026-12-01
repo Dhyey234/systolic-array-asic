@@ -1,0 +1,7 @@
+# Third-party notices
+
+[MIT](LICENSE) applies to original INT8 Systolic Array Accelerator RTL, software, verification, flow configuration and documentation. ORFS, OpenROAD, OpenSTA, OpenRCX, Yosys, Slang, Kepler Formal, KLayout and Verilator are separately obtained tools and retain their upstream terms. [Pinned tools](docs/PHYSICAL_DESIGN.md#pinned-tool-versions)
+
+The educational platform combines the Nangate Open Cell Library with FreePDK45. At ORFS revision `58710a4b342a6f8b3e4b1a87b51def0e2121bcc6`, the platform README credits the Nangate library release and documents changes to the flow copy. The matching platform Apache-2.0 text is retained for reference. [Pinned platform files](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/tree/58710a4b342a6f8b3e4b1a87b51def0e2121bcc6/flow/platforms/nangate45) · [Platform license text](results/physical/NANGATE45-LICENSE.txt)
+
+The platform license and README identify the upstream distribution. File-level redistribution clearance for the complete set of merged standard-cell geometry, serialized device databases, derived netlists, deck marker files, raw reports and rendered layouts was unavailable for this release. Its tree carries project source, original RTL figures and tests, scalar CAD results and artifact hashes. The pinned environment obtains the libraries and deck separately. [Local CAD reproduction](docs/PHYSICAL_DESIGN.md#reproduce-locally)

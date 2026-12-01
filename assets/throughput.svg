@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 554" role="img" aria-labelledby="title description" font-family="Inter, Arial, sans-serif">
+<title id="title">Systolic matrix multiply throughput</title>
+<desc id="description">Useful work during device-busy cycles · Verilator RTL regression · MAX_DIM = 8</desc>
+<rect width="1120" height="554" rx="16" fill="#f8fbfa"/>
+<text x="46.0" y="58.0" fill="#142c32" font-size="32" text-anchor="start" font-weight="700">Systolic matrix multiply throughput</text>
+<text x="46.0" y="90.0" fill="#4a6267" font-size="16" text-anchor="start" font-weight="400">Useful work during device-busy cycles · Verilator RTL regression · MAX_DIM = 8</text>
+<rect x="56" y="109" width="14" height="14" rx="3" fill="#176d65"/>
+<text x="78.0" y="121.0" fill="#4a6267" font-size="14" text-anchor="start" font-weight="400">4×4 array</text>
+<rect x="158" y="109" width="14" height="14" rx="3" fill="#9c471d"/>
+<text x="180.0" y="121.0" fill="#4a6267" font-size="14" text-anchor="start" font-weight="400">8×8 array</text>
+<path d="M214.0 150.0L214.0 485.0" stroke="#dce5e2" fill="none"/>
+<text x="214.0" y="508.0" fill="#4a6267" font-size="13" text-anchor="middle" font-weight="400">0</text>
+<path d="M415.5 150.0L415.5 485.0" stroke="#dce5e2" fill="none"/>
+<text x="415.5" y="508.0" fill="#4a6267" font-size="13" text-anchor="middle" font-weight="400">16</text>
+<path d="M617.0 150.0L617.0 485.0" stroke="#dce5e2" fill="none"/>
+<text x="617.0" y="508.0" fill="#4a6267" font-size="13" text-anchor="middle" font-weight="400">32</text>
+<path d="M818.5 150.0L818.5 485.0" stroke="#dce5e2" fill="none"/>
+<text x="818.5" y="508.0" fill="#4a6267" font-size="13" text-anchor="middle" font-weight="400">48</text>
+<path d="M1020.0 150.0L1020.0 485.0" stroke="#dce5e2" fill="none"/>
+<text x="1020.0" y="508.0" fill="#4a6267" font-size="13" text-anchor="middle" font-weight="400">64</text>
+<text x="197.0" y="182.0" fill="#142c32" font-size="16" text-anchor="end" font-weight="700">1 × 1 × 1</text>
+<rect x="214" y="164" width="1.05" height="15" rx="3" fill="#176d65"/>
+<text x="224.0" y="176.0" fill="#142c32" font-size="13" text-anchor="start" font-weight="700">0.08</text>
+<rect x="214" y="185" width="0.52" height="15" rx="3" fill="#9c471d"/>
+<text x="223.5" y="197.0" fill="#142c32" font-size="13" text-anchor="start" font-weight="700">0.04</text>
+<text x="197.0" y="249.0" fill="#142c32" font-size="16" text-anchor="end" font-weight="700">4 × 4 × 4</text>
+<rect x="214" y="231" width="53.73" height="15" rx="3" fill="#176d65"/>
+<text x="276.7" y="243.0" fill="#142c32" font-size="13" text-anchor="start" font-weight="700">4.27</text>
+<rect x="214" y="252" width="29.85" height="15" rx="3" fill="#9c471d"/>
+<text x="252.9" y="264.0" fill="#142c32" font-size="13" text-anchor="start" font-weight="700">2.37</text>
+<text x="197.0" y="316.0" fill="#142c32" font-size="16" text-anchor="end" font-weight="700">4 × 4 × 8</text>
+<rect x="214" y="298" width="84.84" height="15" rx="3" fill="#176d65"/>
+<text x="307.8" y="310.0" fill="#142c32" font-size="13" text-anchor="start" font-weight="700">6.74</text>
+<rect x="214" y="319" width="52.00" height="15" rx="3" fill="#9c471d"/>
+<text x="275.0" y="331.0" fill="#142c32" font-size="13" text-anchor="start" font-weight="700">4.13</text>
+<text x="197.0" y="383.0" fill="#142c32" font-size="16" text-anchor="end" font-weight="700">8 × 8 × 8</text>
+<rect x="214" y="365" width="84.84" height="15" rx="3" fill="#176d65"/>
+<text x="307.8" y="377.0" fill="#142c32" font-size="13" text-anchor="start" font-weight="700">6.74</text>
+<rect x="214" y="386" width="208.00" height="15" rx="3" fill="#9c471d"/>
+<text x="431.0" y="398.0" fill="#142c32" font-size="13" text-anchor="start" font-weight="700">16.52</text>
+<text x="197.0" y="450.0" fill="#142c32" font-size="16" text-anchor="end" font-weight="700">7 × 5 × 8</text>
+<rect x="214" y="432" width="46.40" height="15" rx="3" fill="#176d65"/>
+<text x="269.4" y="444.0" fill="#142c32" font-size="13" text-anchor="start" font-weight="700">3.68</text>
+<rect x="214" y="453" width="113.75" height="15" rx="3" fill="#9c471d"/>
+<text x="336.8" y="465.0" fill="#142c32" font-size="13" text-anchor="start" font-weight="700">9.03</text>
+<text x="46.0" y="537.0" fill="#4a6267" font-size="13" text-anchor="start" font-weight="400">Shapes are M × N × K. Useful MACs per device-busy cycle. Peak is 16 for 4×4 and 64 for 8×8.</text>
+</svg>

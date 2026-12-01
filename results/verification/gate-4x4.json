@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "provenance": "Zero-delay Verilator mapped gate simulation",
+  "array_size": 4,
+  "max_dim": 8,
+  "seed": 1618033,
+  "status": "passed",
+  "netlist_sha256": "ce0cb14cb4174efebc1e9cf75e13fe35aa44d91784dadd8f5692efc01fb334c2",
+  "verilator": "Verilator 5.055 devel rev v5.054-449-g0697660a6 (mod)",
+  "operation_count": 115,
+  "outputs_compared": 2534,
+  "protocol": {
+    "simultaneous_response_and_request": 1,
+    "directed_blocked_response_cycles": 5,
+    "reset_during_compute_and_held_response": 1
+  },
+  "completion_checks": true,
+  "nn": {
+    "provenance": "Zero-delay gate simulation with mapped layer 1 outputs reused in layer 2",
+    "predictions": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3
+    ],
+    "matched_labels": 8,
+    "samples": 8
+  }
+}

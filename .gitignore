@@ -1,0 +1,9 @@
+/.tools/
+/build/
+/.venv/
+/results/local/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+/.env
+/.env.local

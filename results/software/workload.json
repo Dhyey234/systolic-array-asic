@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "execution": "software_reference",
+  "workload": "noisy 2x4 pattern classifier",
+  "training": "hand-designed detector weights",
+  "dimensions": [
+    8,
+    8,
+    4
+  ],
+  "seed": 17068,
+  "samples": 8,
+  "classes": [
+    "vertical",
+    "horizontal",
+    "descending",
+    "ascending"
+  ],
+  "labels": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+  ],
+  "float_predictions": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+  ],
+  "fixed_predictions": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+  ],
+  "int8_logits": [
+    [
+      38,
+      -4,
+      -5,
+      -4
+    ],
+    [
+      30,
+      -3,
+      -4,
+      -3
+    ],
+    [
+      -7,
+      33,
+      -4,
+      -2
+    ],
+    [
+      -5,
+      21,
+      -3,
+      -1
+    ],
+    [
+      -5,
+      -1,
+      16,
+      0
+    ],
+    [
+      -5,
+      -1,
+      16,
+      0
+    ],
+    [
+      -5,
+      -2,
+      -3,
+      24
+    ],
+    [
+      -8,
+      -5,
+      -6,
+      46
+    ]
+  ],
+  "float_correct": 8,
+  "fixed_correct": 8,
+  "prediction_agreement": 8,
+  "hidden_quantization_error": {
+    "elements": 64,
+    "max_absolute_error": 0.009916394096267572,
+    "mean_absolute_error": 0.0005348200461301523,
+    "root_mean_square_error": 0.0020179716424955025
+  },
+  "output_quantization_error": {
+    "elements": 32,
+    "max_absolute_error": 0.011374303446216427,
+    "mean_absolute_error": 0.00254685281149829,
+    "root_mean_square_error": 0.0032822601830431036
+  }
+}

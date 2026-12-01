@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 439" role="img" aria-labelledby="title description">
+<title id="title">Scratchpad memory hierarchy</title>
+<desc id="description">Reference geometry D = 8, S = 4 · four banks in each scratchpad</desc>
+<defs><marker id="tip" viewBox="0 0 7 7" refX="6.5" refY="3.5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="context-stroke"/></marker></defs>
+<rect width="1020" height="439" rx="20" fill="#0a1724"/>
+<text x="37" y="45" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start">Scratchpad memory hierarchy</text>
+<text x="38" y="73" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Reference geometry D = 8, S = 4 · four banks in each scratchpad</text>
+<path d="M38 89H982" stroke="#35526a"/>
+<text x="55" y="127" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">Scratchpad</text>
+<text x="249" y="127" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">Capacity</text>
+<text x="435" y="127" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">Bank</text>
+<text x="621" y="127" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start">Address in bank</text>
+<rect x="39" y="146" width="941" height="43" rx="9" fill="#10283a" stroke="#35526a"/>
+<text x="55" y="173" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start">Activation A</text>
+<text x="249" y="173" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">64 × INT8</text>
+<text x="435" y="173" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">row mod S</text>
+<text x="621" y="173" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">⌊row/S⌋ × D + k</text>
+<rect x="39" y="196" width="941" height="43" rx="9" fill="#10283a" stroke="#35526a"/>
+<text x="55" y="223" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start">Weight W</text>
+<text x="249" y="223" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">64 × INT8</text>
+<text x="435" y="223" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">col mod S</text>
+<text x="621" y="223" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">⌊col/S⌋ × D + k</text>
+<rect x="39" y="246" width="941" height="43" rx="9" fill="#10283a" stroke="#35526a"/>
+<text x="55" y="273" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start">Bias</text>
+<text x="249" y="273" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">8 × INT32</text>
+<text x="435" y="273" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">col mod S</text>
+<text x="621" y="273" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">⌊col/S⌋</text>
+<rect x="39" y="296" width="941" height="43" rx="9" fill="#10283a" stroke="#35526a"/>
+<text x="55" y="323" fill="#80b7ff" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start">Result C</text>
+<text x="249" y="323" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">64 × INT32</text>
+<text x="435" y="323" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">col mod S</text>
+<text x="621" y="323" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">row × (D/S) + ⌊col/S⌋</text>
+<polyline points="40,372 980,372" fill="none" stroke="#35526a" stroke-width="2" stroke-linejoin="round"/>
+<text x="40" y="402" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Per tile: parallel A / W bank reads → 16 PE-local sums → column-parallel writeback</text>
+</svg>

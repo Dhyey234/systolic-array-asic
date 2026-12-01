@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" role="img" aria-labelledby="title description">
+<title id="title">Processing element</title>
+<desc id="description">Operands follow registered links. The partial sum remains local.</desc>
+<defs><marker id="tip" viewBox="0 0 7 7" refX="6.5" refY="3.5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="context-stroke"/></marker></defs>
+<rect width="880" height="430" rx="20" fill="#0a1724"/>
+<text x="37" y="45" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start">Processing element</text>
+<text x="38" y="73" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Operands follow registered links. The partial sum remains local.</text>
+<path d="M38 89H842" stroke="#35526a"/>
+<rect x="38" y="126" width="216" height="65" rx="9" fill="#10283a" stroke="#57d9c3"/>
+<text x="51" y="152" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">A input from west</text>
+<text x="51" y="173" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Signed INT8 + valid</text>
+<rect x="38" y="236" width="216" height="65" rx="9" fill="#10283a" stroke="#ffcd80"/>
+<text x="51" y="262" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">W input from north</text>
+<text x="51" y="283" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Signed INT8 + valid</text>
+<rect x="319" y="174" width="202" height="68" rx="9" fill="#10283a" stroke="#57d9c3"/>
+<text x="332" y="200" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">8 × 8 multiplier</text>
+<text x="332" y="221" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Signed 16-bit product</text>
+<rect x="319" y="292" width="202" height="68" rx="9" fill="#10283a" stroke="#c6a8ff"/>
+<text x="332" y="318" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Add and wrap</text>
+<text x="332" y="339" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">INT32 accumulation</text>
+<rect x="613" y="126" width="228" height="65" rx="9" fill="#10283a" stroke="#57d9c3"/>
+<text x="626" y="152" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">A register → east</text>
+<text x="626" y="173" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Capture on step + A valid</text>
+<rect x="613" y="218" width="228" height="65" rx="9" fill="#10283a" stroke="#ffcd80"/>
+<text x="626" y="244" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">W register → south</text>
+<text x="626" y="265" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Capture on step + W valid</text>
+<rect x="613" y="310" width="228" height="65" rx="9" fill="#10283a" stroke="#c6a8ff"/>
+<text x="626" y="336" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">INT32 accumulator</text>
+<text x="626" y="357" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Capture on step + both valid</text>
+<polyline points="254,158 283,158 283,188 319,188" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="254,269 284,269 284,226 319,226" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="283,158 283,108 589,108 589,158 613,158" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="284,269 284,263 590,263 590,249 613,249" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="420,242 420,292" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="521,330 613,330" fill="none" stroke="#c6a8ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="613,354 578,354 578,386 407,386 407,360" fill="none" stroke="#c6a8ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="39" y="408" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start">Tile clear and reset clear the partial sum and link state</text>
+</svg>

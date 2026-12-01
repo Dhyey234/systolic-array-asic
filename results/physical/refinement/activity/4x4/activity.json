@@ -1,0 +1,60 @@
+{
+  "array_size": 4,
+  "max_dim": 8,
+  "shape_mnk": [
+    8,
+    8,
+    8
+  ],
+  "seed": 1618033,
+  "clock_period_ns": 5,
+  "vcd_scope": "TOP/accelerator",
+  "vcd_tick_ps": 100,
+  "netlist_sha256": "6d06102c1e18e0de5346a538a06a1ccc0c1ec158203c4c9c75c404e65bf8bcf2",
+  "spef_sha256": "16d42521c96c99b02a81693f1f49f3821dfa97d336ecfa943da14f206543d618",
+  "verilator": "Verilator 5.055 devel rev v5.054-449-g0697660a6 (mod)",
+  "workloads": [
+    {
+      "name": "raw",
+      "flags": 0,
+      "duration_ns": 2462.5,
+      "vcd_sha256": "f98262cc9c6d74f23aad6f7a2ed3c2c21c1af5c4c54d539456765d23ad2831d7",
+      "oracle_vectors_sha256": "4d5496588c7de76e4906353ebb212ba65230321cccb528d025964b71e43403ad",
+      "annotation_pins": {
+        "vcd": 178363,
+        "unannotated": 524
+      },
+      "power_watts": {
+        "internal": 0.007152169,
+        "switching": 0.0025646896,
+        "leakage": 0.0017341113,
+        "total": 0.011450971
+      },
+      "estimated_window_energy_nj": 28.1980160875,
+      "oracle_result": "PASS raw 8 8 8 76 512 128 128 64 4 56 476 208 0",
+      "activity_convergence_warning": false
+    },
+    {
+      "name": "fused",
+      "flags": 7,
+      "duration_ns": 2542.5,
+      "vcd_sha256": "53c8054bcb55051e1083a158373b9d30008cba995d514d759c19a04ef5e6a06b",
+      "oracle_vectors_sha256": "641eaab1d341e8756d3b45827b2d5290a0ce968f1a02ccc7e0fc9385050380d0",
+      "annotation_pins": {
+        "vcd": 178363,
+        "unannotated": 524
+      },
+      "power_watts": {
+        "internal": 0.0076307645,
+        "switching": 0.0025718298,
+        "leakage": 0.0017314424,
+        "total": 0.011934036
+      },
+      "estimated_window_energy_nj": 30.34228653,
+      "oracle_result": "PASS fused 8 8 8 76 512 128 128 64 4 56 492 208 0",
+      "activity_convergence_warning": false
+    }
+  ],
+  "checkpoint_revision": "fab02099825b1a6d515290b6cb8510e8d71404b4",
+  "analysis_revision": "bd82257e2dabb93d879edc5515bf31c711e21895"
+}

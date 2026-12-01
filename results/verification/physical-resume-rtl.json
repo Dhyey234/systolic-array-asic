@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "provenance": "Saved Verilator RTL binaries with regenerated independent oracle vectors",
+  "rtl_sha256": "1868b5c3f97470d8cd377191295f36d44d136d0dd503bfc049af859153963303",
+  "seed": 1618033,
+  "configurations": [
+    {
+      "array_size": 4,
+      "max_dim": 8,
+      "operation_count": 115,
+      "outputs_compared": 2534
+    },
+    {
+      "array_size": 8,
+      "max_dim": 8,
+      "operation_count": 115,
+      "outputs_compared": 2670
+    }
+  ]
+}

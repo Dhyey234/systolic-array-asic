@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 400" role="img" aria-labelledby="title description">
+<title id="title">ASIC physical design checkpoints</title>
+<desc id="description">Nangate45 · 4×4 and 8×8 variants · MAX_DIM = 8 · 5 ns target</desc>
+<defs><marker id="tip" viewBox="0 0 7 7" refX="6.5" refY="3.5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="context-stroke"/></marker></defs>
+<rect width="1120" height="400" rx="20" fill="#0a1724"/>
+<text x="37" y="45" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start">ASIC physical design checkpoints</text>
+<text x="38" y="73" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Nangate45 · 4×4 and 8×8 variants · MAX_DIM = 8 · 5 ns target</text>
+<path d="M38 89H1082" stroke="#35526a"/>
+<rect x="40" y="118" width="245" height="70" rx="9" fill="#10283a" stroke="#80b7ff"/>
+<text x="53" y="144" fill="#80b7ff" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Technology mapping</text>
+<text x="53" y="165" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Yosys / ABC cell netlist</text>
+<rect x="305" y="118" width="245" height="70" rx="9" fill="#10283a" stroke="#80b7ff"/>
+<text x="318" y="144" fill="#80b7ff" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Floorplan and placement</text>
+<text x="318" y="165" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Power grid and legal cells</text>
+<rect x="570" y="118" width="245" height="70" rx="9" fill="#10283a" stroke="#57d9c3"/>
+<text x="583" y="144" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Clock tree synthesis</text>
+<text x="583" y="165" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Clock buffers and timing repair</text>
+<rect x="835" y="118" width="245" height="70" rx="9" fill="#10283a" stroke="#57d9c3"/>
+<text x="848" y="144" fill="#57d9c3" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Global routing</text>
+<text x="848" y="165" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">5_1_grt.odb + SDC</text>
+<polyline points="285,153 305,153" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="550,153 570,153" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="815,153 835,153" fill="none" stroke="#57d9c3" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<rect x="835" y="245" width="245" height="70" rx="9" fill="#10283a" stroke="#ffcd80"/>
+<text x="848" y="271" fill="#ffcd80" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Detailed routing</text>
+<text x="848" y="292" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">5_2_route.odb + router markers</text>
+<rect x="570" y="245" width="245" height="70" rx="9" fill="#10283a" stroke="#c6a8ff"/>
+<text x="583" y="271" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Extraction and STA</text>
+<text x="583" y="292" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Final SPEF, slack and area</text>
+<rect x="305" y="245" width="245" height="70" rx="9" fill="#10283a" stroke="#c6a8ff"/>
+<text x="318" y="271" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">GDSII stream</text>
+<text x="318" y="292" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">Merged geometry and hierarchy</text>
+<rect x="40" y="245" width="245" height="70" rx="9" fill="#10283a" stroke="#c6a8ff"/>
+<text x="53" y="271" fill="#c6a8ff" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start">Independent stream DRC</text>
+<text x="53" y="292" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start">FreePDK45 rule-deck markers</text>
+<polyline points="957,188 957,245" fill="none" stroke="#ffcd80" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="835,280 815,280" fill="none" stroke="#c6a8ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="570,280 550,280" fill="none" stroke="#c6a8ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="305,280 285,280" fill="none" stroke="#c6a8ff" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="40" y="354" fill="#e5f0f7" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start">The RTL oracle verifies behavior. Netlist equivalence checks logic preservation after physical optimization.</text>
+<text x="40" y="379" fill="#a1b8c9" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start">Router marks, stream rule-deck marks and static timing each describe a different check.</text>
+</svg>
